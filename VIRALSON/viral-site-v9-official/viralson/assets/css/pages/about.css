@@ -1,0 +1,38 @@
+/* Styles that belong only to the page: about */
+.s-224b51.s-224b51 { display: none; }
+.s-967bc0.s-967bc0 { font-size: 2rem; color: var(--primary-blue); margin-bottom: 0.8rem; opacity: 0.6; }
+.s-5aab2b.s-5aab2b { margin-bottom: 0.8rem; }
+.s-a729d7.s-a729d7 { margin-bottom: 4rem; }
+.s-135a20.s-135a20 { font-size: 1.1rem; line-height: 1.8; color: var(--text-dark); margin-bottom: 1.5rem; }
+.s-de7d30.s-de7d30 { font-size: 1.05rem; line-height: 1.8; color: var(--text-light); margin-bottom: 1.5rem; }
+.s-fe9cf9.s-fe9cf9 { font-size: 2.2rem; color: var(--primary-blue); font-weight: 800; }
+.s-e15b85.s-e15b85 { color: var(--text-light); font-size: 0.95rem; }
+.s-370cb3.s-370cb3 { border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); width: 100%; }
+.s-d6f41e.s-d6f41e { margin-top: 2.5rem; }
+.s-46105d.s-46105d { padding: 2rem; }
+.s-4709bb.s-4709bb { font-size: 2.2rem; color: var(--primary-blue); margin-bottom: 1rem; }
+.s-e2f2b5.s-e2f2b5 { font-size: 1.3rem; margin-bottom: 0.8rem; color: var(--dark-blue); }
+.s-06df47.s-06df47 { font-size: 2.2rem; color: var(--green); margin-bottom: 1rem; }
+.s-f8357e.s-f8357e { font-size: 2.2rem; color: var(--purple); margin-bottom: 1rem; }
+.s-83f6d6.s-83f6d6 { background: var(--card-bg); padding: clamp(1.5rem, 4vw, 3rem); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border: 1px solid var(--border-color); max-width: 800px; margin: 0 auto; }
+.s-77d129.s-77d129 { font-size: clamp(1.5rem, 3vw, 1.8rem); color: var(--dark-blue); margin-bottom: 0.5rem; text-align: center; }
+.s-5ba2c8.s-5ba2c8 { text-align: center; color: var(--text-light); margin-bottom: 2rem; }
+.s-362473.s-362473 { background: var(--light-blue); padding: 1.5rem; border-radius: var(--radius-sm); }
+.s-89951a.s-89951a { font-size: 1.6rem; color: var(--primary-blue); margin-bottom: 0.5rem; }
+.s-9e0cdc.s-9e0cdc { color: var(--dark-blue); }
+.s-6e47c6.s-6e47c6 { font-size: 0.95rem; }
+.s-1e4789.s-1e4789 { margin-bottom: 1.2rem; display: inline-flex; }
+.s-b4f996.s-b4f996 { background: rgba(255,255,255,0.18); }
+.s-33e85a.s-33e85a { color: #ffffff; }
+.s-88f670.s-88f670 { font-size: 0.95rem; opacity: 0.85; margin-bottom: 1.2rem; }
+.s-4b9d27.s-4b9d27 { font-size: 0.95rem; margin-bottom: 0.4rem; }
+.s-c55fa2.s-c55fa2 { font-size: 0.85rem; opacity: 0.8; margin-bottom: 1rem; }
+.s-c8b354.s-c8b354 { margin-bottom: 0.6rem; }
+.s-01105b.s-01105b { padding: 10px; font-size: 0.9rem; border-radius: 4px; }
+.s-56311e.s-56311e { width: 100%; padding: 10px; font-size: 0.9rem; }
+.s-2b449c.s-2b449c { margin-right: 5px; color: var(--primary-blue); }
+.s-6ec01b.s-6ec01b { margin-left: 6px; }
+.s-cc1bc0.s-cc1bc0 { color: var(--green); margin-right: 4px; }
+.s-dec378.s-dec378 { font-size: 2.5rem; color: var(--green); margin-bottom: 0.8rem; }
+.s-b03426.s-b03426 { font-size: 1.3rem; margin-bottom: 0.4rem; color: var(--text-dark); }
+.s-16eec0.s-16eec0 { font-size: 0.92rem; color: var(--text-light); }

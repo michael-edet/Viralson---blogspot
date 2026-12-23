@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+
+<html data-root="" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Viral Son | Modern Blogging Platform</title>
+<meta content="Viral Son is a modern blogging platform for trending news, entertainment, technology, lifestyle, and community discussions." name="description"/>
+<!-- OpenGraph Metadata -->
+<meta content="Viral Son | Modern Blogging Platform" property="og:title"/>
+<meta content="Viral Son is a modern blogging platform for trending news, entertainment, technology, lifestyle, and community discussions." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://viralson.com/" property="og:url"/>
+<!-- Font Awesome -->
+<link href="assets/css/common/icons.css" rel="stylesheet"/>
+<!-- Master Stylesheet -->
+<link href="assets/css/common/style.css" rel="stylesheet"/><link href="assets/css/pages/index.css" rel="stylesheet"/>
+<!-- Theme Initialization to prevent FOUC -->
+<script src="assets/js/common/theme-init.js"></script>
+</head>
+<body class="" data-page="home">
+<!-- Global Reusable Page Loader -->
+<!-- Reusable Page Loader Component -->
+<div class="page-loader" id="pageLoader">
+<div class="vs-logo">VS</div>
+<div class="loading-lines">
+<div class="line"></div>
+<div class="line"></div>
+<div class="line"></div>
+<div class="line"></div>
+</div>
+</div>
+<script src="assets/js/common/page-loader.js"></script>
+<!-- Dynamic Header -->
+<!-- Header Component with Search, Dark Mode & Navigation -->
+<header>
+<div class="container header-container">
+<a class="logo" href="index.html">
+<div class="logo-icon">VS</div>
+<div class="logo-text">Viral Son</div>
+</a>
+<!-- Desktop Navigation -->
+<nav class="nav-wrapper">
+<ul class="nav-menu" id="navMenu">
+<li><a class="nav-link active" href="index.html">Home</a></li>
+<li><a class="nav-link" href="news/index.html">News</a></li>
+<li><a class="nav-link" href="entertainment/index.html">Entertainment</a></li>
+<li><a class="nav-link" href="technology/index.html">Technology</a></li>
+<li><a class="nav-link" href="sports/index.html">Sports</a></li>
+<li><a class="nav-link" href="lifestyle/index.html">Lifestyle</a></li>
+<li><a class="nav-link" href="community/index.html">Community</a></li>
+<li><a class="nav-link" href="about/index.html">About</a></li>
+<li><a class="nav-link" href="contact/index.html">Contact</a></li>
+</ul>
+</nav>
+<!-- Header Actions: Search, Dark Mode, Mobile Toggle -->
+<div class="header-actions">
+<!-- Search Button -->
+<button aria-label="Open search dialog" class="action-btn search-trigger" id="searchOpenBtn" title="Search site (Press /)">
+<i class="fas fa-search"></i>
+<span class="search-hint">Search...</span>
+</button>
+<!-- Dark Mode Toggle Button -->
+<button aria-label="Toggle dark mode" class="action-btn theme-toggle" id="themeToggleBtn" title="Toggle dark/light mode">
+<i class="fas fa-moon" id="themeIcon"></i>
+</button>
+<!-- Mobile Menu Toggle Button -->
+<button aria-label="Toggle mobile menu" class="mobile-menu-btn" id="mobileMenuBtn">
+<i class="fas fa-bars" id="menuIcon"></i>
+</button>
+</div>
+</div>
+</header>
+<!-- Site-Wide Search Modal Overlay -->
+<div aria-hidden="true" aria-modal="true" class="search-modal-backdrop" id="searchModal" role="dialog">
+<div class="search-modal-card">
+<div class="search-input-wrapper">
+<i class="fas fa-search search-input-icon"></i>
+<input autocomplete="off" class="search-input" id="searchInput" placeholder="Search news, tech, music, guides, topics..." type="text"/>
+<button aria-label="Clear search input" class="search-clear-btn s-224b51" id="searchClearBtn" type="button">
+<i class="fas fa-times"></i>
+</button>
+<button aria-label="Close search" class="search-close-btn" id="searchCloseBtn" type="button">
+<span class="esc-badge">ESC</span>
+</button>
+</div>
+<div class="search-results-container">
+<div class="search-summary s-224b51" id="searchResultsSummary"></div>
+<ul class="search-results-list" id="searchResultsList"></ul>
+<div class="search-empty-state" id="searchEmptyState">
+<i class="fas fa-search s-967bc0"></i>
+<p>Type keywords to search across articles, audio downloads, and topic hubs.</p>
+<div class="search-quick-tags">
+<span>Popular:</span>
+<button class="quick-tag-btn" data-act="click:a37040b96" type="button">Climate</button>
+<button class="quick-tag-btn" data-act="click:aa038cd0b" type="button">AI</button>
+<button class="quick-tag-btn" data-act="click:a61bec4c8" type="button">Phone</button>
+<button class="quick-tag-btn" data-act="click:ab64da772" type="button">Music</button>
+<button class="quick-tag-btn" data-act="click:a3eb2e998" type="button">Productivity</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src="assets/js/common/header-search.js"></script>
+<!-- Main Content Area -->
+<main>
+<!-- Hero Section -->
+<section class="hero hero--globe">
+<div class="container hero-container">
+<div class="hero-content">
+<span class="post-category s-a81b40">Trending Right Now</span>
+<h1 class="hero-title">Discover What's Shaping Tomorrow</h1>
+<p class="hero-subtitle">Your premier digital destination for breaking stories, in-depth technology analyses, music releases, and thought-provoking lifestyle features.</p>
+<div class="s-7e7ff1">
+<a class="btn" href="#featured">Explore Latest Stories</a>
+<a class="btn btn-outline" href="news/index.html">Browse News Hub</a>
+</div>
+</div>
+<div class="hero-image hero-slider-wrap"><div aria-label="Top categories" aria-roledescription="carousel" class="hero-slider" data-hero-slider="" data-interval="3000" role="region">
+<div class="hero-slider-frame">
+<div class="hero-slider-track">
+<a aria-label="1 of 5: News" aria-roledescription="slide" class="hero-slide" href="news/index.html" role="group">
+<img alt="News category" decoding="async" src="https://images.unsplash.com/photo-1588681664899-f142ff2dc9b1?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-newspaper"></i> Top category</span><h2 class="hero-slide-title">News</h2><p class="hero-slide-text">Breaking stories, politics, business and world events.</p><span class="hero-slide-cta">Explore News <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="2 of 5: Entertainment" aria-roledescription="slide" class="hero-slide" href="entertainment/index.html" role="group">
+<img alt="Entertainment category" decoding="async" src="https://images.unsplash.com/photo-1489599809505-7c8e1c8bfc26?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-clapperboard"></i> Top category</span><h2 class="hero-slide-title">Entertainment</h2><p class="hero-slide-text">Music releases, film teasers, festivals and culture.</p><span class="hero-slide-cta">Explore Entertainment <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="3 of 5: Technology" aria-roledescription="slide" class="hero-slide" href="technology/index.html" role="group">
+<img alt="Technology category" decoding="async" src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-microchip"></i> Top category</span><h2 class="hero-slide-title">Technology</h2><p class="hero-slide-text">AI, gadgets, security and the future of computing.</p><span class="hero-slide-cta">Explore Technology <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="4 of 5: Sports" aria-roledescription="slide" class="hero-slide" href="sports/index.html" role="group">
+<img alt="Sports category" decoding="async" src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-futbol"></i> Top category</span><h2 class="hero-slide-title">Sports</h2><p class="hero-slide-text">Football, basketball, tennis, motorsport and athletics.</p><span class="hero-slide-cta">Explore Sports <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="5 of 5: Lifestyle" aria-roledescription="slide" class="hero-slide" href="lifestyle/index.html" role="group">
+<img alt="Lifestyle category" decoding="async" src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-leaf"></i> Top category</span><h2 class="hero-slide-title">Lifestyle</h2><p class="hero-slide-text">Wellness, productivity, minimalism and mindful living.</p><span class="hero-slide-cta">Explore Lifestyle <i class="fas fa-arrow-right"></i></span></span>
+</a>
+</div>
+<span aria-hidden="true" class="hero-counter">1 / 5</span>
+<button aria-label="Previous slide" class="hero-nav prev" type="button"><i class="fas fa-chevron-left"></i></button>
+<button aria-label="Next slide" class="hero-nav next" type="button"><i class="fas fa-chevron-right"></i></button>
+<div class="hero-slider-bar"><div class="hero-dots"><button aria-label="Show slide 1" class="hero-dot" type="button"></button><button aria-label="Show slide 2" class="hero-dot" type="button"></button><button aria-label="Show slide 3" class="hero-dot" type="button"></button><button aria-label="Show slide 4" class="hero-dot" type="button"></button><button aria-label="Show slide 5" class="hero-dot" type="button"></button></div><button aria-label="Pause automatic rotation" class="hero-play" type="button"><i class="fas fa-pause"></i></button></div>
+</div>
+</div></div>
+</div>
+</section>
+<!-- Breaking News Ticker -->
+<section class="breaking-news">
+<div class="container breaking-container">
+<span class="breaking-label">HOT STORY</span>
+<div class="breaking-text">
+<a class="s-fa6a5f" href="posts/global-climate-summit/index.html">Global Climate Summit reaches historic agreement on carbon emissions - 195 countries commit to net-zero framework →</a>
+</div>
+</div>
+</section>
+<!-- Featured Posts Section -->
+<section class="featured-posts s-eb6e7a" id="featured">
+<div class="container">
+<div class="s-73cdbe">
+<h2 class="section-title s-c42e0e">Featured Articles</h2>
+<a class="s-c5d75e" href="technology/index.html">View All Tech →</a>
+</div>
+<div class="posts-grid">
+<!-- Card 1 -->
+<article class="post-card">
+<div class="post-image">
+<img alt="Artificial Intelligence" loading="lazy" src="https://images.unsplash.com/photo-1586227740560-8cf2732c1531?auto=format&amp;fit=crop&amp;w=600&amp;q=80"/>
+</div>
+<div class="post-content">
+<span class="post-category tech">Technology</span>
+<h3 class="post-title"><a href="posts/future-of-ai/index.html">The Future of AI in Everyday Life</a></h3>
+<p class="post-excerpt">How artificial intelligence and agentic models are transforming our daily workflows, smart homes, and creative routines.</p>
+<div class="post-meta">
+<span>June 15, 2026</span>
+<span>5 min read</span>
+<span>By <a class="byline-link" href="author/alex-morgan/index.html">Alex Morgan</a></span></div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="post-card">
+<div class="post-image">
+<img alt="Productive Habits" loading="lazy" src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&amp;fit=crop&amp;w=600&amp;q=80"/>
+</div>
+<div class="post-content">
+<span class="post-category life">Lifestyle</span>
+<h3 class="post-title"><a href="posts/productive-habits/index.html">10 Habits of Highly Productive People</a></h3>
+<p class="post-excerpt">Discover actionable morning rituals, deep work protocols, and cognitive strategies that top performers use daily.</p>
+<div class="post-meta">
+<span>June 12, 2026</span>
+<span>4 min read</span>
+<span>By <a class="byline-link" href="author/julian-reed/index.html">Julian Reed</a></span></div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="post-card">
+<div class="post-image">
+<img alt="Sleep Science" loading="lazy" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&amp;fit=crop&amp;w=600&amp;q=80"/>
+</div>
+<div class="post-content">
+<span class="post-category life">Health &amp; Wellness</span>
+<h3 class="post-title"><a href="posts/better-sleep-science/index.html">The Science Behind Better Sleep</a></h3>
+<p class="post-excerpt">Understanding circadian rhythm biology, blue light mitigation, and clinical protocols for rejuvenating rest.</p>
+<div class="post-meta">
+<span>June 10, 2026</span>
+<span>6 min read</span>
+<span>By <a class="byline-link" href="author/maya-patel/index.html">Dr. Maya Patel</a></span></div>
+</div>
+</article>
+</div>
+</div>
+</section><!-- AD SLOT home-1: configure in assets/js/common/ads-config.js --><aside aria-label="Advertisement" class="ad-slot" data-ad-slot="home-1"><span class="ad-slot-label">Advertisement</span><div class="ad-slot-body"></div></aside>
+<!-- Latest News Section -->
+<section class="news s-4f56d2">
+<div class="container">
+<h2 class="section-title">Latest Global News</h2>
+<div class="news-container">
+<div class="news-main">
+<!-- Large Highlight Card -->
+<div class="news-card featured">
+<div class="news-image">
+<img alt="Global Summit" loading="lazy" src="https://images.unsplash.com/photo-1588681664899-f142ff2dc9b1?auto=format&amp;fit=crop&amp;w=600&amp;q=80"/>
+</div>
+<div class="news-content">
+<span class="post-category news">Breaking News</span>
+<h3 class="news-title"><a href="posts/global-climate-summit/index.html">Global Summit Addresses Climate Change Solutions</a></h3>
+<p class="news-date">June 18, 2026 • 7 min read • By <a class="byline-link" href="author/michael-chen/index.html">Michael Chen</a></p>
+<p class="s-18eb93">World leaders gather to formalize actionable timelines for emissions caps, renewable infrastructure investments, and biodiversity preservation.</p>
+<a class="btn" href="posts/global-climate-summit/index.html">Read Full Story</a>
+</div>
+</div>
+<!-- Secondary Cards Grid -->
+<div class="two-col-grid">
+<div class="news-card">
+<div class="news-image s-af4599">
+<img alt="Smartphone tech" loading="lazy" src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&amp;fit=crop&amp;w=600&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category tech">Gadgets</span>
+<h4 class="s-7f21ba"><a href="posts/revolutionary-foldable-phone/index.html">Revolutionary Foldable Phone Breaks New Ground</a></h4>
+<p class="news-date">June 17, 2026 • By <a class="byline-link" href="author/david-kim/index.html">David Kim</a></p>
+</div>
+</div>
+<div class="news-card">
+<div class="news-image s-af4599">
+<img alt="Market growth" loading="lazy" src="https://images.unsplash.com/photo-1551135049-8a33b5883817?auto=format&amp;fit=crop&amp;w=600&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category news">Markets</span>
+<h4 class="s-7f21ba"><a href="news/index.html">Tech Sector Surges as Clean Energy Index Sets Records</a></h4>
+<p class="news-date">June 16, 2026</p>
+</div>
+</div>
+</div>
+</div>
+<!-- News Sidebar -->
+<aside class="news-sidebar">
+<div class="sidebar-widget">
+<h3 class="sidebar-title">Trending Now</h3>
+<ul class="trending-list">
+<li class="trending-item">
+<a class="trending-title" href="posts/minimalism-lifestyle/index.html">Minimalism: Simplifying Your Life for True Joy</a>
+<div class="trending-meta"><span>Lifestyle</span> • <span>14.2K views</span></div>
+</li>
+<li class="trending-item">
+<a class="trending-title" href="posts/summer-music-festival/index.html">Summer Music Festival 2026 Announces Lineup</a>
+<div class="trending-meta"><span>Entertainment</span> • <span>18.5K views</span></div>
+</li>
+<li class="trending-item">
+<a class="trending-title" href="download/music/index.html">Single Download: "Midnight Whispers" - Aurora</a>
+<div class="trending-meta"><span>Music Release</span> • <span>9.8K downloads</span></div>
+</li>
+<li class="trending-item">
+<a class="trending-title" href="posts/midnight-dreams-track/index.html">Audio Feature: "Midnight Dreams" by Alex Parker</a>
+<div class="trending-meta"><span>Exclusive</span> • <span>7.1K views</span></div>
+</li>
+</ul>
+</div>
+<div class="sidebar-widget s-9f5705">
+<h3 class="sidebar-title s-291dcf">Join Our Community</h3>
+<p class="s-b4fe22">Engage with over 30,000 passionate writers, creators, and readers in topic channels.</p>
+<a class="btn btn-purple s-199b6f" href="community/index.html">Enter Community Hub</a>
+</div>
+</aside>
+</div>
+</div>
+</section>
+<!-- Entertainment & Music Spotlights -->
+<section class="entertainment s-eb6e7a">
+<div class="container">
+<div class="s-729b8a">
+<h2 class="section-title s-c42e0e">Entertainment &amp; Media</h2>
+<a class="s-c5d75e" href="entertainment/index.html">Browse All Entertainment →</a>
+</div>
+<div class="posts-grid">
+<article class="post-card">
+<div class="post-image">
+<img alt="Music Festival" loading="lazy" src="https://images.unsplash.com/photo-1489599809505-7c8e1c8bfc26?auto=format&amp;fit=crop&amp;w=600&amp;q=80"/>
+</div>
+<div class="post-content">
+<span class="post-category ent">Festival</span>
+<h3 class="post-title"><a href="posts/summer-music-festival/index.html">Summer Music Festival Lineup Revealed</a></h3>
+<p class="post-excerpt">Headliners, stage breakdowns, and acoustic highlights for this summer's most anticipated outdoor festival.</p>
+<div class="post-meta">
+<span>June 14, 2026</span>
+<a class="s-c5d75e" href="posts/summer-music-festival/index.html">Read More →</a>
+<span>By <a class="byline-link" href="author/marcus-rivera/index.html">Marcus Rivera</a></span></div>
+</div>
+</article>
+<article class="post-card">
+<div class="post-image">
+<img alt="Midnight Whispers track" loading="lazy" src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&amp;fit=crop&amp;w=600&amp;q=80"/>
+</div>
+<div class="post-content">
+<span class="post-category ent">Single Release</span>
+<h3 class="post-title"><a href="download/music/index.html">"Midnight Whispers" by Aurora (Audio)</a></h3>
+<p class="post-excerpt">Experience the mesmerizing vocal harmonies and electronic textures. Available for high-res lossless download.</p>
+<div class="post-meta">
+<span>Audio Single</span>
+<a class="btn btn-green s-94e1ad" href="download/music/index.html">Download</a>
+<span>By <a class="byline-link" href="author/viral-son-music-desk/index.html">Viral Son Music Desk</a></span></div>
+</div>
+</article>
+<article class="post-card">
+<div class="post-image">
+<img alt="Midnight Dreams track" loading="lazy" src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&amp;fit=crop&amp;w=600&amp;q=80"/>
+</div>
+<div class="post-content">
+<span class="post-category ent">Track Premiere</span>
+<h3 class="post-title"><a href="posts/midnight-dreams-track/index.html">"Midnight Dreams" by Alex Parker</a></h3>
+<p class="post-excerpt">Interactive audio player, track stems, and behind-the-scenes recording diary of Parker's newest album preview.</p>
+<div class="post-meta">
+<span>June 9, 2026</span>
+<a class="s-c5d75e" href="posts/midnight-dreams-track/index.html">Listen Now →</a>
+<span>By <a class="byline-link" href="author/viral-son-music-desk/index.html">Viral Son Music Desk</a></span></div>
+</div>
+</article>
+</div>
+</div>
+</section><!-- AD SLOT home-2: configure in assets/js/common/ads-config.js --><aside aria-label="Advertisement" class="ad-slot" data-ad-slot="home-2"><span class="ad-slot-label">Advertisement</span><div class="ad-slot-body"></div></aside>
+<!-- Community Showcase Section -->
+<section class="s-95ffe9">
+<div class="container split-feature-layout">
+<div>
+<span class="post-category s-cf207c">Collaborative Hub</span>
+<h2 class="s-0e22fc">Be Part of the Conversation</h2>
+<p class="s-bfa291">Join a community of thought leaders, indie writers, and curious readers sharing perspectives on tomorrow's world.</p>
+<ul class="s-d57fd8">
+<li class="s-c2df14"><i class="fas fa-check-circle s-fd8403"></i> Exclusive member articles &amp; early preview downloads</li>
+<li class="s-c2df14"><i class="fas fa-check-circle s-fd8403"></i> Submit guest editorials and articles for review</li>
+<li class="s-108eb0"><i class="fas fa-check-circle s-fd8403"></i> Moderated discussion boards across all key topics</li>
+</ul>
+<a class="btn" href="community/index.html">Explore Community</a>
+</div>
+<div class="s-3545e3">
+<h3 class="s-ffa929">Send Us a Message</h3>
+<p class="s-4560a1">Have a story pitch, question, or feedback for the editors?</p>
+<form data-act="submit:a273d9c7a">
+<div class="form-group">
+<label>Name</label>
+<input class="form-control" placeholder="Your Full Name" required="" type="text"/>
+</div>
+<div class="form-group">
+<label>Email</label>
+<input class="form-control" placeholder="Your Email Address" required="" type="email"/>
+</div>
+<div class="form-group">
+<label>Message</label>
+<textarea class="form-control s-4ea3de" placeholder="How can we collaborate?" required=""></textarea>
+</div>
+<button class="btn s-199b6f" type="submit">Submit Inquiry</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Dynamic Footer -->
+<!-- Dynamic Footer Component -->
+<section class="mailchimp-band" id="newsletter">
+<div class="container">
+<!-- ===================== MAILCHIMP SPACE (home page band) =====================
+     This form sends emails to Mailchimp once you set your address in assets/js/common/mailchimp.js
+     OPTION: prefer Mailchimp's own embed code? Delete the <form> below and paste it inside the
+     <div id="mailchimp-embed-space"></div> instead.
+     ============================================================================ -->
+<h2>Get the best stories in your inbox</h2>
+<p>Join our free newsletter. One email, the day's most-shared stories. Unsubscribe anytime.</p>
+<div id="mailchimp-embed-space">
+<form class="mc-form" data-mailchimp="band" novalidate="">
+<div class="mc-row"><input aria-label="Email address" autocomplete="email" class="form-control" placeholder="Your email address" required="" type="email"/><button class="btn" type="submit">Subscribe</button></div>
+<p aria-live="polite" class="mc-status"></p>
+</form>
+</div>
+</div>
+</section>
+<footer>
+<div class="container">
+<div class="footer-container">
+<!-- Brand Column -->
+<div class="footer-col">
+<a class="logo s-1e4789" href="index.html">
+<div class="logo-icon s-b4f996">VS</div>
+<div class="logo-text s-33e85a">Viral Son</div>
+</a>
+<p class="s-88f670">
+                    Your trusted destination for trending news, deep-dive technology insights, lifestyle guides, entertainment culture, and vibrant community discussions.
+                </p>
+<div class="social-links">
+<a aria-label="Facebook" class="social-link" href="https://facebook.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-facebook-f"></i></a>
+<a aria-label="Twitter" class="social-link" href="https://twitter.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-twitter"></i></a>
+<a aria-label="Instagram" class="social-link" href="https://instagram.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-instagram"></i></a>
+<a aria-label="LinkedIn" class="social-link" href="https://linkedin.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+</div>
+</div>
+<!-- Quick Links Column -->
+<div class="footer-col">
+<h3>Quick Links</h3>
+<ul class="footer-links">
+<li class="footer-link"><a href="index.html">Home</a></li>
+<li class="footer-link"><a href="news/index.html">News</a></li>
+<li class="footer-link"><a href="entertainment/index.html">Entertainment</a></li>
+<li class="footer-link"><a href="technology/index.html">Technology</a></li>
+<li class="footer-link"><a href="sports/index.html">Sports</a></li>
+<li class="footer-link"><a href="lifestyle/index.html">Lifestyle</a></li>
+<li class="footer-link"><a href="community/index.html">Community Hub</a></li>
+<li class="footer-link"><a href="about/index.html">About Us</a></li>
+<li class="footer-link"><a href="contact/index.html">Contact Us</a></li>
+<li class="footer-link"><a href="terms/index.html">Terms &amp; Conditions</a></li>
+</ul>
+</div>
+<!-- Dynamic Category Column -->
+<div class="footer-col">
+<h3>Top Sections</h3>
+<ul class="footer-links">
+<li class="footer-link"><a href="news/index.html">Latest News</a></li>
+<li class="footer-link"><a href="technology/index.html">Tech Horizons</a></li>
+<li class="footer-link"><a href="entertainment/index.html">Entertainment</a></li>
+<li class="footer-link"><a href="lifestyle/index.html">Lifestyle &amp; Wellness</a></li>
+<li class="footer-link"><a href="community/index.html">Community Voices</a></li>
+</ul>
+</div>
+<!-- Contact & Newsletter Column -->
+<div class="footer-col">
+<h3>Contact &amp; Updates</h3>
+<p class="s-4b9d27">
+<strong>Department:</strong>
+<a class="email-link" data-email="info@viralson.com" href="mail/index.html?to=info%40viralson.com" title="Write an email to info@viralson.com">info@viralson.com</a>
+</p>
+<p class="s-c55fa2">
+                    Get curated daily digests and viral stories delivered straight to your inbox.
+                </p>
+<!-- MAILCHIMP SPACE (footer form): connects through assets/js/common/mailchimp.js --><form class="footer-form" data-mailchimp="footer" novalidate="">
+<div class="form-group s-c8b354">
+<input class="form-control s-01105b" placeholder="Enter your email" required="" type="email"/>
+</div>
+<button class="btn s-56311e" type="submit">Subscribe Now</button>
+<p aria-live="polite" class="mc-status"></p></form>
+</div>
+</div>
+<div class="copyright">
+<p>© <span id="footerCurrentYear">2026</span> Viral Son. All rights reserved. Powered by <a class="powered-by" href="#" title="Colony Core">Colony Core</a><!-- PUT THE COLONY CORE WEBSITE ADDRESS IN THE href OF THE LINK ABOVE --></p>
+</div>
+</div>
+</footer>
+<!-- Auto-Update Yearly Date Script -->
+<script src="assets/js/common/footer-year.js"></script>
+<!-- Sitewide Newsletter Popup Modal -->
+<!-- Triggered Newsletter Signup Modal with Blur Backdrop & Theme Matching -->
+<div aria-hidden="true" aria-modal="true" class="newsletter-modal-backdrop s-224b51" id="newsletterModalBackdrop" role="dialog">
+<div class="newsletter-modal-card" id="newsletterModalCard">
+<!-- Prominent Close Button -->
+<button aria-label="Close newsletter popup" class="newsletter-close-btn" id="newsletterCloseBtn" title="Close (ESC)" type="button">
+<i class="fas fa-times"></i>
+</button>
+<!-- Badge -->
+<div class="newsletter-modal-badge">
+<i class="fas fa-bolt s-2b449c"></i> Daily Viral Dispatch
+        </div>
+<h3 class="newsletter-modal-title">Stay Ahead of the Curve</h3>
+<p class="newsletter-modal-desc">
+            Get our editors' top investigative scoops, breaking tech &amp; sports reports, and cultural premieres delivered directly to your inbox every morning.
+        </p>
+<!-- Newsletter Submission Form -->
+<!-- MAILCHIMP SPACE (popup form): connects through assets/js/common/mailchimp.js --><form class="newsletter-modal-form" data-mailchimp-popup="1" id="newsletterModalForm">
+<div class="newsletter-input-group">
+<input autocomplete="email" class="newsletter-modal-input" id="newsletterModalEmail" placeholder="Enter your email address" required="" type="email"/>
+<button class="btn newsletter-modal-submit" id="newsletterModalSubmit" type="submit">
+<span>Subscribe Free</span>
+<i class="fas fa-arrow-right s-6ec01b"></i>
+</button>
+</div>
+<p class="newsletter-privacy-note">
+<i class="fas fa-shield-alt s-cc1bc0"></i> Zero spam. One-click unsubscribe anytime.
+            </p>
+</form>
+<!-- Success Confirmation State (shown post-submit) -->
+<div class="newsletter-success-state s-224b51" id="newsletterSuccessState">
+<i class="fas fa-check-circle s-dec378"></i>
+<h4 class="s-b03426">Welcome to Viral Son!</h4>
+<p class="s-16eec0">You're on the VIP list. We've queued your first morning briefing.</p>
+</div>
+</div>
+</div>
+<script src="assets/js/common/newsletter-popup.js"></script>
+<script src="assets/js/common/mailchimp.js"></script>
+<script src="assets/js/common/inline-actions.js"></script><script src="assets/js/common/ads-config.js"></script><script src="assets/js/common/ad-slots.js"></script><script src="assets/js/common/nav-more.js"></script><script src="assets/js/common/theme-alert.js"></script><script src="assets/js/common/hero-slider.js"></script></body>
+</html>

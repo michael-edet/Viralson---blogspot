@@ -1,0 +1,543 @@
+{
+  "authors": [
+    {
+      "slug": "viral-son-music-desk",
+      "name": "Viral Son Music Desk",
+      "role": "Music & Audio Curation Team",
+      "location": "Sound Lab",
+      "avatar": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=300&q=80",
+      "bio": "Covering music premieres, cinematic soundtracks, international festivals, and emerging electronic innovators.",
+      "bio_full": "Curating sonic breakthroughs, spatial audio releases, emerging producers, and lossless listening experiences across all digital and vinyl releases. Our sound engineers review multitrack stems, master recordings, and live acoustic arrangements.",
+      "social": [
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/viralson_music",
+          "icon": "fab fa-x-twitter",
+          "title": "Follow Viral Son Music Desk on X (Twitter)",
+          "followers": 8100
+        },
+        {
+          "label": "Personal website",
+          "href": "https://viralson.com/download/music/",
+          "icon": "fas fa-globe",
+          "title": "Visit Viral Son Music Desk's personal site",
+          "followers": null
+        }
+      ],
+      "team": true,
+      "followers_total": 8100,
+      "followers_label": "8.1k"
+    },
+    {
+      "slug": "viral-son-cinema-desk",
+      "name": "Viral Son Cinema Desk",
+      "role": "Editorial Contributor",
+      "location": "Viral Son Newsroom",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80",
+      "bio": "Investigative cinema journalism, film festival coverage, blockbuster analysis, and film score critiques.",
+      "bio_full": "Writer and cultural analyst covering emerging stories, technological innovation, and societal trends across digital media. Focusing on clear, research-backed storytelling and thoughtful perspectives on modern culture.",
+      "social": [
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/viralson_mag",
+          "icon": "fab fa-x-twitter",
+          "title": "Follow Viral Son Cinema Desk on X (Twitter)",
+          "followers": 6400
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://linkedin.com/company/viralson",
+          "icon": "fab fa-linkedin-in",
+          "title": "Connect with Viral Son Cinema Desk on LinkedIn",
+          "followers": 2300
+        },
+        {
+          "label": "Personal website",
+          "href": "https://viralson.com/",
+          "icon": "fas fa-globe",
+          "title": "Visit Viral Son Cinema Desk's personal site",
+          "followers": null
+        }
+      ],
+      "team": true,
+      "followers_total": 8700,
+      "followers_label": "8.7k"
+    },
+    {
+      "slug": "maya-patel",
+      "name": "Dr. Maya Patel",
+      "role": "Health, Neuroscience & Wellness Writer",
+      "location": "Boston, MA",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80",
+      "bio": "Sleep researcher and clinical neuroscientist writing on chronobiology, autonomic nervous system balance, and cognitive longevity.",
+      "bio_full": "Neuroscientist and science communicator investigating circadian biology, sleep architecture, and sustainable lifestyle adaptations in modern digital work. Holding a Ph.D. in Cognitive Neuroscience from Harvard Medical School, Dr. Patel translates peer-reviewed chronobiology research into actionable sleep hygiene and focus routines for modern knowledge workers.",
+      "social": [
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/drmayapatel",
+          "icon": "fab fa-x-twitter",
+          "title": "Follow Dr. Maya Patel on X (Twitter)",
+          "followers": 9200
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://linkedin.com/in/drmayapatel",
+          "icon": "fab fa-linkedin-in",
+          "title": "Connect with Dr. Maya Patel on LinkedIn",
+          "followers": 5600
+        },
+        {
+          "label": "Personal website",
+          "href": "https://mayapatelscience.org/",
+          "icon": "fas fa-globe",
+          "title": "Visit Dr. Maya Patel's personal site",
+          "followers": null
+        }
+      ],
+      "team": false,
+      "followers_total": 14800,
+      "followers_label": "15k"
+    },
+    {
+      "slug": "alex-morgan",
+      "name": "Alex Morgan",
+      "role": "Senior Technology & AI Editor",
+      "location": "San Francisco, CA",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80",
+      "bio": "Technology researcher investigating machine learning systems, human-computer interaction, and computational linguistics.",
+      "bio_full": "Specialized in generative intelligence, robotics, and human-computer interfaces. Former software engineer and contributor to open-source agentic workflows. Over the past decade, Alex has consulted for frontier research institutions, documented algorithmic shifts across consumer hardware, and lectured on cognitive systems design. At Viral Son, Alex directs coverage on emerging silicon, autonomous agent architectures, and ethics in AI deployment.",
+      "social": [
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/alexmorgan_tech",
+          "icon": "fab fa-x-twitter",
+          "title": "Follow Alex Morgan on X (Twitter)",
+          "followers": 12400
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://linkedin.com/in/alexmorgan-tech",
+          "icon": "fab fa-linkedin-in",
+          "title": "Connect with Alex Morgan on LinkedIn",
+          "followers": 6800
+        },
+        {
+          "label": "Personal website",
+          "href": "https://alexmorgan.dev/",
+          "icon": "fas fa-globe",
+          "title": "Visit Alex Morgan's personal site",
+          "followers": null
+        },
+        {
+          "label": "GitHub",
+          "href": "https://github.com/alexmorgan",
+          "icon": "fab fa-github",
+          "title": "View Alex Morgan on GitHub",
+          "followers": 2800
+        }
+      ],
+      "team": false,
+      "followers_total": 22000,
+      "followers_label": "22k"
+    },
+    {
+      "slug": "michael-chen",
+      "name": "Michael Chen",
+      "role": "Contemporary Culture & Entertainment Critic",
+      "location": "New York, NY",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=300&q=80",
+      "bio": "Environmental correspondent and investigative journalist covering global climate treaties, clean energy policy, and biodiversity treaties.",
+      "bio_full": "Writing on music festivals, streaming industry economics, indie cinema, and digital subcultures shaping pop culture. Michael holds a Master's degree in Media Studies from NYU and regularly attends major international film festivals and electronic music showcases.",
+      "social": [
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/michaelchen_critic",
+          "icon": "fab fa-x-twitter",
+          "title": "Follow Michael Chen on X (Twitter)",
+          "followers": 7300
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://linkedin.com/in/michaelchen-culture",
+          "icon": "fab fa-linkedin-in",
+          "title": "Connect with Michael Chen on LinkedIn",
+          "followers": 3900
+        },
+        {
+          "label": "Personal website",
+          "href": "https://chenculture.net/",
+          "icon": "fas fa-globe",
+          "title": "Visit Michael Chen's personal site",
+          "followers": null
+        }
+      ],
+      "team": false,
+      "followers_total": 11200,
+      "followers_label": "11k"
+    },
+    {
+      "slug": "viral-son-editorial",
+      "name": "Viral Son Editorial",
+      "role": "Staff Editorial Collective",
+      "location": "Central Editorial Desk",
+      "avatar": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=300&q=80",
+      "bio": "Culture and music features team dedicated to deep listening reviews and new releases.",
+      "bio_full": "The collective voice of the Viral Son newsroom, providing aggregated reporting, verified dispatch summaries, and comprehensive investigative coverage across global culture and technology. Operating across international timezones, the editorial desk enforces strict verification protocols, fact-checking workflows, and deep context analysis.",
+      "social": [
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/viralson_mag",
+          "icon": "fab fa-x-twitter",
+          "title": "Follow Viral Son Editorial on X (Twitter)",
+          "followers": 15200
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://linkedin.com/company/viralson",
+          "icon": "fab fa-linkedin-in",
+          "title": "Connect with Viral Son Editorial on LinkedIn",
+          "followers": 3800
+        },
+        {
+          "label": "Personal website",
+          "href": "https://viralson.com/",
+          "icon": "fas fa-globe",
+          "title": "Visit Viral Son Editorial's personal site",
+          "followers": null
+        }
+      ],
+      "team": true,
+      "followers_total": 19000,
+      "followers_label": "19k"
+    },
+    {
+      "slug": "sarah-jenkins",
+      "name": "Sarah Jenkins",
+      "role": "Lifestyle & Design Columnist",
+      "location": "London, UK",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=80",
+      "bio": "Lifestyle essayist and mindfulness coach specializing in slow living, interior design psychology, and intentional habit design.",
+      "bio_full": "Exploring sustainable home environments, intentional consumer habits, modern interior architecture, and everyday wellness. An architectural designer turned essayist, Sarah investigates how sensory spaces and physical surroundings influence psychological calm.",
+      "social": [
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/sarahjenkins_life",
+          "icon": "fab fa-x-twitter",
+          "title": "Follow Sarah Jenkins on X (Twitter)",
+          "followers": 3200
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://linkedin.com/in/sarahjenkins-editor",
+          "icon": "fab fa-linkedin-in",
+          "title": "Connect with Sarah Jenkins on LinkedIn",
+          "followers": 2100
+        },
+        {
+          "label": "Instagram",
+          "href": "https://instagram.com/sarahjenkins_living",
+          "icon": "fab fa-instagram",
+          "title": "Follow Sarah Jenkins on Instagram",
+          "followers": 11600
+        }
+      ],
+      "team": false,
+      "followers_total": 16900,
+      "followers_label": "17k"
+    },
+    {
+      "slug": "julian-reed",
+      "name": "Julian Reed",
+      "role": "Sports Culture & Match Columnist",
+      "location": "Manchester, UK",
+      "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=80",
+      "bio": "Executive coach and productivity consultant authoring systems on cognitive energy management and workflow automation.",
+      "bio_full": "Covering European football tactical developments, major sports analytics, and the emotional drama of matchday athletics. Former performance analyst with senior clubs in England and Spain, Julian breaks down pressing triggers, expected goals models, and locker room dynamics.",
+      "social": [
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/julianreed_sport",
+          "icon": "fab fa-x-twitter",
+          "title": "Follow Julian Reed on X (Twitter)",
+          "followers": 8100
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://linkedin.com/in/julianreed-journalism",
+          "icon": "fab fa-linkedin-in",
+          "title": "Connect with Julian Reed on LinkedIn",
+          "followers": 1900
+        }
+      ],
+      "team": false,
+      "followers_total": 10000,
+      "followers_label": "10k"
+    },
+    {
+      "slug": "david-kim",
+      "name": "David Kim",
+      "role": "Consumer Tech & Hardware Analyst",
+      "location": "Seoul & Los Angeles",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80",
+      "bio": "Senior technology editor reviewing flagship hardware, semiconductors, and mobile interface design.",
+      "bio_full": "Hands-on reviewer and analyst tracking foldable displays, silicon architectures, mobile performance benchmarks, and next-gen gadgets. David manages Viral Son's hardware testing lab, performing stress tests on folding hinges, evaluating thermal efficiency in flagship chips, and tracking trends in modular electronics.",
+      "social": [
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/davidkim_hardware",
+          "icon": "fab fa-x-twitter",
+          "title": "Follow David Kim on X (Twitter)",
+          "followers": 6700
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://linkedin.com/in/davidkim-tech",
+          "icon": "fab fa-linkedin-in",
+          "title": "Connect with David Kim on LinkedIn",
+          "followers": 4200
+        },
+        {
+          "label": "Personal website",
+          "href": "https://davidkimreviews.com/",
+          "icon": "fas fa-globe",
+          "title": "Visit David Kim's personal site",
+          "followers": null
+        }
+      ],
+      "team": false,
+      "followers_total": 10900,
+      "followers_label": "11k"
+    },
+    {
+      "slug": "viral-son-staff",
+      "name": "Viral Son Staff",
+      "role": "Editorial Newsroom Desk",
+      "location": "Global Newsroom",
+      "avatar": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=300&q=80",
+      "bio": "Editorial team curating commentary on digital media formats, journalism ethics, and publishing trends.",
+      "bio_full": "Delivering timely updates, curated briefings, and verified reporting on culture, technology, sports, and community discussions. Our newsroom staff maintains round-the-clock coverage to ensure accurate, balanced, and insightful reporting.",
+      "social": [
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/viralson_mag",
+          "icon": "fab fa-x-twitter",
+          "title": "Follow Viral Son Staff on X (Twitter)",
+          "followers": 3200
+        },
+        {
+          "label": "Personal website",
+          "href": "https://viralson.com/",
+          "icon": "fas fa-globe",
+          "title": "Visit Viral Son Staff's personal site",
+          "followers": null
+        }
+      ],
+      "team": true,
+      "followers_total": 3200,
+      "followers_label": "3.2k"
+    },
+    {
+      "slug": "marcus-rivera",
+      "name": "Marcus Rivera",
+      "role": "Productivity & Mindful Living Author",
+      "location": "Austin, TX",
+      "avatar": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=300&q=80",
+      "bio": "Music critic and festival correspondent covering electronic music, alternative rock, and contemporary vinyl culture.",
+      "bio_full": "Author and researcher exploring intentional minimalism, habit systems, deep work routines, and the philosophy of quiet focus. Marcus has authored two best-selling monographs on digital minimalism and hosts weekly deep-work workshops for creative professionals.",
+      "social": [
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/marcusrivera_life",
+          "icon": "fab fa-x-twitter",
+          "title": "Follow Marcus Rivera on X (Twitter)",
+          "followers": 4800
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://linkedin.com/in/marcusrivera",
+          "icon": "fab fa-linkedin-in",
+          "title": "Connect with Marcus Rivera on LinkedIn",
+          "followers": 3300
+        },
+        {
+          "label": "Personal website",
+          "href": "https://marcusrivera.com/",
+          "icon": "fas fa-globe",
+          "title": "Visit Marcus Rivera's personal site",
+          "followers": null
+        }
+      ],
+      "team": false,
+      "followers_total": 8100,
+      "followers_label": "8.1k"
+    },
+    {
+      "slug": "daniel-okafor",
+      "name": "Daniel Okafor",
+      "role": "Global Affairs & Environmental Correspondent",
+      "location": "Nairobi & Geneva",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80",
+      "bio": "Daniel has covered European football for over a decade, reporting from four World Cups and more than 200 Champions League matches. He specialises in tactical analysis and long-form match reporting.",
+      "bio_full": "Covering international climate summits, renewable energy transitions, and cross-border environmental governance across emerging economies. Daniel has spent fifteen years reporting from frontline climate accords, UN general assemblies, and reforestation field stations across Sub-Saharan Africa and Europe. His work focuses on actionable municipal policies and equitable resource transitions.",
+      "social": [
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/daniel_okafor",
+          "icon": "fab fa-x-twitter",
+          "title": "Follow Daniel Okafor on X (Twitter)",
+          "followers": 5900
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://linkedin.com/in/danielokafor-policy",
+          "icon": "fab fa-linkedin-in",
+          "title": "Connect with Daniel Okafor on LinkedIn",
+          "followers": 2700
+        },
+        {
+          "label": "Personal website",
+          "href": "https://danielokafor.earth/",
+          "icon": "fas fa-globe",
+          "title": "Visit Daniel Okafor's personal site",
+          "followers": null
+        }
+      ],
+      "team": false,
+      "followers_total": 8600,
+      "followers_label": "8.6k"
+    }
+  ],
+  "posts": [
+    {
+      "path": "download/music",
+      "title": "Premiere: \"Midnight Whispers\" by Aurora — Official Single & Visualizer Release",
+      "category": "Entertainment",
+      "date": "June 11, 2026",
+      "excerpt": "Aurora's haunting new single merges analog synth pads with soulful vocals. Experience the official music release and stream the multi-platform preview widgets.",
+      "image": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=640&q=80",
+      "author": "viral-son-music-desk",
+      "editor": "viral-son-editorial"
+    },
+    {
+      "path": "download/music0",
+      "title": "Film Teaser & Score Premiere: \"Echoes of Tomorrow\" (Sci-Fi Cinema Release)",
+      "category": "Entertainment",
+      "date": "June 11, 2026",
+      "excerpt": "Director Denis Moreau's upcoming cyberpunk thriller 'Echoes of Tomorrow' debuts its official teaser trailer alongside its synthesized orchestral score.",
+      "image": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=640&q=80",
+      "author": "viral-son-cinema-desk",
+      "editor": "viral-son-music-desk"
+    },
+    {
+      "path": "posts/better-sleep-science",
+      "title": "The Science Behind Better Sleep",
+      "category": "Lifestyle",
+      "date": "June 10, 2026",
+      "excerpt": "Understanding circadian rhythm biology, sleep architecture, and clinical recommendations for restorative nighttime recovery.",
+      "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=640&q=80",
+      "author": "maya-patel",
+      "editor": "sarah-jenkins"
+    },
+    {
+      "path": "posts/future-of-ai",
+      "title": "The Future of AI in Everyday Life",
+      "category": "Technology",
+      "date": "June 15, 2026",
+      "excerpt": "How artificial intelligence is transforming our daily routines, workplace workflows, and creative endeavors.",
+      "image": "https://images.unsplash.com/photo-1586227740560-8cf2732c1531?auto=format&fit=crop&w=640&q=80",
+      "author": "alex-morgan",
+      "editor": "viral-son-editorial"
+    },
+    {
+      "path": "posts/global-climate-summit",
+      "title": "Global Summit Reaches Historic Agreement on Climate Change Solutions",
+      "category": "News",
+      "date": "June 18, 2026",
+      "excerpt": "World leaders gather to discuss actionable plans for reducing carbon emissions and protecting biodiversity, with 195 countries committing to new targets.",
+      "image": "https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?auto=format&fit=crop&w=640&q=80",
+      "author": "michael-chen",
+      "editor": "daniel-okafor"
+    },
+    {
+      "path": "posts/midnight-dreams-track",
+      "title": "Release Spotlight: \"Midnight Dreams\" by Alex Parker",
+      "category": "Entertainment",
+      "date": "June 9, 2026",
+      "excerpt": "Experience the new atmospheric synth-wave single by Alex Parker. Interactive audio preview, track stems, and studio liner notes.",
+      "image": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=640&q=80",
+      "author": "viral-son-music-desk",
+      "editor": "viral-son-editorial"
+    },
+    {
+      "path": "posts/midnight-whispers",
+      "title": "Download \"Midnight Whispers\" by Aurora",
+      "category": "Entertainment",
+      "date": "June 13, 2026",
+      "excerpt": "Vocalist and ambient producer Aurora returns with 'Midnight Whispers', an ethereal blend of acoustic resonance and digital sub-bass.",
+      "image": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=640&q=80",
+      "author": "viral-son-editorial",
+      "editor": "viral-son-cinema-desk"
+    },
+    {
+      "path": "posts/minimalism-lifestyle",
+      "title": "Minimalism: How Simplifying Your Life Can Lead to Happiness",
+      "category": "Lifestyle",
+      "date": "June 16, 2026",
+      "excerpt": "Discover how intentional decluttering, digital sabbaticals, and spatial serenity elevate focus, peace of mind, and daily wellbeing.",
+      "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=640&q=80",
+      "author": "sarah-jenkins",
+      "editor": "marcus-rivera"
+    },
+    {
+      "path": "posts/productive-habits",
+      "title": "10 Habits of Highly Productive People",
+      "category": "Lifestyle",
+      "date": "June 12, 2026",
+      "excerpt": "Discover the daily routines, deep work rituals, and cognitive systems that successful individuals swear by.",
+      "image": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=640&q=80",
+      "author": "julian-reed",
+      "editor": "marcus-rivera"
+    },
+    {
+      "path": "posts/revolutionary-foldable-phone",
+      "title": "Revolutionary Foldable Phone Breaks New Ground in Mobile Technology",
+      "category": "Technology",
+      "date": "June 17, 2026",
+      "excerpt": "With a creaseless titanium hinge, ultra-thin flexible display, and multi-window multitasking, this flagship heralds a new era of pocket computers.",
+      "image": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=640&q=80",
+      "author": "david-kim",
+      "editor": "alex-morgan"
+    },
+    {
+      "path": "posts/simple-post",
+      "title": "Modern Storytelling in the Digital Age",
+      "category": "News",
+      "date": "June 8, 2026",
+      "excerpt": "How independent writers, digital journalists, and visual artists are reclaiming creative sovereignty online.",
+      "image": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=80",
+      "author": "viral-son-staff",
+      "editor": "viral-son-editorial"
+    },
+    {
+      "path": "posts/summer-music-festival",
+      "title": "Summer Music Festival 2026 Announces Full Lineup",
+      "category": "Entertainment",
+      "date": "June 14, 2026",
+      "excerpt": "With iconic headliners, indie discoveries, and immersive spatial audio stages, this summer's festival is gearing up to be a legendary weekend.",
+      "image": "https://images.unsplash.com/photo-1489599809505-7c8e1c8bfc26?auto=format&fit=crop&w=640&q=80",
+      "author": "marcus-rivera",
+      "editor": "michael-chen"
+    },
+    {
+      "path": "posts/united-late-winner",
+      "title": "Late Winner Sends United Through to the Final in Dramatic Fashion",
+      "category": "Sports",
+      "date": "June 24, 2026",
+      "excerpt": "A stoppage-time strike sealed a remarkable comeback, capping one of the most thrilling semi-finals in recent memory. Here's how the night unfolded.",
+      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=640&q=80",
+      "author": "daniel-okafor",
+      "editor": "julian-reed"
+    }
+  ],
+  "note": "posts[].author = who wrote it, posts[].editor = who edited it (sample editors - change them here and in the author pages)."
+}

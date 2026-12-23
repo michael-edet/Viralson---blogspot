@@ -1,0 +1,51 @@
+/* Styles that belong only to the page: community */
+.s-224b51.s-224b51 { display: none; }
+.s-967bc0.s-967bc0 { font-size: 2rem; color: var(--primary-blue); margin-bottom: 0.8rem; opacity: 0.6; }
+.s-25f7e0.s-25f7e0 { background:#e8eaf6; color:#3f51b5; margin-bottom: 0.8rem; }
+.s-4458cf.s-4458cf { padding: 2.5rem 0 1rem 0; }
+.s-624910.s-624910 { text-align: center; max-width: 780px; margin: 0 auto 2.5rem auto; }
+.s-c230a2.s-c230a2 { background: var(--light-blue); color: var(--primary-blue); font-weight: 700; margin-bottom: 0.6rem; }
+.s-5aab2b.s-5aab2b { margin-bottom: 0.8rem; }
+.s-4e2948.s-4e2948 { font-size: 1.05rem; color: var(--text-light); line-height: 1.6; }
+.s-fa4903.s-fa4903 { font-size: 0.75rem; opacity: 0.8; }
+.s-a729d7.s-a729d7 { margin-bottom: 4rem; }
+.s-6a21f8.s-6a21f8 { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+.s-6026cf.s-6026cf { background: var(--white); padding: 1.8rem; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border-left: 4px solid var(--primary-blue); }
+.s-915626.s-915626 { display: flex; justify-content: space-between; margin-bottom: 0.5rem; }
+.s-bdec30.s-bdec30 { font-size: 0.85rem; color: var(--text-light); }
+.s-fad98f.s-fad98f { font-size: 1.25rem; margin-bottom: 0.6rem; }
+.s-01b1cc.s-01b1cc { font-size: 0.95rem; color: var(--text-light); margin-bottom: 1rem; }
+.s-017ddc.s-017ddc { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-light); }
+.s-46bbb3.s-46bbb3 { background: var(--white); padding: 1.8rem; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border-left: 4px solid var(--green); }
+.s-ebacee.s-ebacee { background: var(--white); padding: 1.8rem; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border-left: 4px solid var(--purple); }
+.s-ed5818.s-ed5818 { margin-bottom: 2rem; position: relative; overflow: hidden; }
+.s-606efc.s-606efc { font-size: 0.72rem; }
+.s-5b5248.s-5b5248 { margin-top: 0.35rem; }
+.s-e5c12d.s-e5c12d { font-size: 0.92rem; color: var(--text-light); margin-bottom: 1.2rem; line-height: 1.5; }
+.s-4aa581.s-4aa581 { background: var(--light-blue); padding: 1rem; border-radius: var(--radius-sm); border: 1px dashed var(--primary-blue); margin-bottom: 1.2rem; }
+.s-6c8eeb.s-6c8eeb { font-weight: 700; font-size: 0.85rem; color: var(--dark-blue); margin-bottom: 0.4rem; display: flex; align-items: center; gap: 6px; }
+.s-0d63bb.s-0d63bb { color: var(--primary-blue); }
+.s-aea7ae.s-aea7ae { list-style: none; font-size: 0.82rem; color: var(--text-dark); padding-left: 0; margin: 0; line-height: 1.6; }
+.s-6c4b8e.s-6c4b8e { color: var(--green); margin-right: 6px; }
+.s-dd4b27.s-dd4b27 { margin-bottom: 0.85rem; }
+.s-6b7db9.s-6b7db9 { font-size: 0.85rem; font-weight: 600; }
+.s-3d0b67.s-3d0b67 { width: 100%; display: flex; align-items: center; justify-content: center; gap: 6px; }
+.s-9f5705.s-9f5705 { background: var(--light-blue); }
+.s-c83179.s-c83179 { list-style: none; font-size: 0.9rem; color: var(--text-dark); }
+.s-c8b354.s-c8b354 { margin-bottom: 0.6rem; }
+.s-447459.s-447459 { color: var(--green); margin-right: 8px; }
+.s-e45224.s-e45224 { color: var(--primary-blue); margin-right: 8px; }
+.s-1e4789.s-1e4789 { margin-bottom: 1.2rem; display: inline-flex; }
+.s-b4f996.s-b4f996 { background: rgba(255,255,255,0.18); }
+.s-33e85a.s-33e85a { color: #ffffff; }
+.s-88f670.s-88f670 { font-size: 0.95rem; opacity: 0.85; margin-bottom: 1.2rem; }
+.s-4b9d27.s-4b9d27 { font-size: 0.95rem; margin-bottom: 0.4rem; }
+.s-c55fa2.s-c55fa2 { font-size: 0.85rem; opacity: 0.8; margin-bottom: 1rem; }
+.s-01105b.s-01105b { padding: 10px; font-size: 0.9rem; border-radius: 4px; }
+.s-56311e.s-56311e { width: 100%; padding: 10px; font-size: 0.9rem; }
+.s-2b449c.s-2b449c { margin-right: 5px; color: var(--primary-blue); }
+.s-6ec01b.s-6ec01b { margin-left: 6px; }
+.s-cc1bc0.s-cc1bc0 { color: var(--green); margin-right: 4px; }
+.s-dec378.s-dec378 { font-size: 2.5rem; color: var(--green); margin-bottom: 0.8rem; }
+.s-b03426.s-b03426 { font-size: 1.3rem; margin-bottom: 0.4rem; color: var(--text-dark); }
+.s-16eec0.s-16eec0 { font-size: 0.92rem; color: var(--text-light); }

@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+
+<html data-root="../" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sports News, Match Reports &amp; Tactical Analysis | Viral Son</title>
+<meta content="Breaking sports news, match analysis, tactical breakdowns, transfer updates, and athlete stories from around the world." name="description"/>
+<!-- OpenGraph Metadata -->
+<meta content="Sports News, Match Reports &amp; Tactical Analysis | Viral Son" property="og:title"/>
+<meta content="Breaking sports news, match analysis, tactical breakdowns, transfer updates, and athlete stories from around the world." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://viralson.com/sports/" property="og:url"/>
+<!-- Font Awesome -->
+<link href="../assets/css/common/icons.css" rel="stylesheet"/>
+<!-- Master Stylesheet -->
+<link href="../assets/css/common/style.css" rel="stylesheet"/><link href="../assets/css/pages/sports.css" rel="stylesheet"/>
+<!-- Theme Initialization to prevent FOUC -->
+<script src="../assets/js/common/theme-init.js"></script>
+</head>
+<body class="">
+<!-- Global Reusable Page Loader -->
+<!-- Reusable Page Loader Component -->
+<div class="page-loader" id="pageLoader">
+<div class="vs-logo">VS</div>
+<div class="loading-lines">
+<div class="line"></div>
+<div class="line"></div>
+<div class="line"></div>
+<div class="line"></div>
+</div>
+</div>
+<script src="../assets/js/common/page-loader.js"></script>
+<!-- Dynamic Header -->
+<!-- Header Component with Search, Dark Mode & Navigation -->
+<header>
+<div class="container header-container">
+<a class="logo" href="../index.html">
+<div class="logo-icon">VS</div>
+<div class="logo-text">Viral Son</div>
+</a>
+<!-- Desktop Navigation -->
+<nav class="nav-wrapper">
+<ul class="nav-menu" id="navMenu">
+<li><a class="nav-link" href="../index.html">Home</a></li>
+<li><a class="nav-link" href="../news/index.html">News</a></li>
+<li><a class="nav-link" href="../entertainment/index.html">Entertainment</a></li>
+<li><a class="nav-link" href="../technology/index.html">Technology</a></li>
+<li><a class="nav-link active" href="index.html">Sports</a></li>
+<li><a class="nav-link" href="../lifestyle/index.html">Lifestyle</a></li>
+<li><a class="nav-link" href="../community/index.html">Community</a></li>
+<li><a class="nav-link" href="../about/index.html">About</a></li>
+<li><a class="nav-link" href="../contact/index.html">Contact</a></li>
+</ul>
+</nav>
+<!-- Header Actions: Search, Dark Mode, Mobile Toggle -->
+<div class="header-actions">
+<!-- Search Button -->
+<button aria-label="Open search dialog" class="action-btn search-trigger" id="searchOpenBtn" title="Search site (Press /)">
+<i class="fas fa-search"></i>
+<span class="search-hint">Search...</span>
+</button>
+<!-- Dark Mode Toggle Button -->
+<button aria-label="Toggle dark mode" class="action-btn theme-toggle" id="themeToggleBtn" title="Toggle dark/light mode">
+<i class="fas fa-moon" id="themeIcon"></i>
+</button>
+<!-- Mobile Menu Toggle Button -->
+<button aria-label="Toggle mobile menu" class="mobile-menu-btn" id="mobileMenuBtn">
+<i class="fas fa-bars" id="menuIcon"></i>
+</button>
+</div>
+</div>
+</header>
+<!-- Site-Wide Search Modal Overlay -->
+<div aria-hidden="true" aria-modal="true" class="search-modal-backdrop" id="searchModal" role="dialog">
+<div class="search-modal-card">
+<div class="search-input-wrapper">
+<i class="fas fa-search search-input-icon"></i>
+<input autocomplete="off" class="search-input" id="searchInput" placeholder="Search news, tech, music, guides, topics..." type="text"/>
+<button aria-label="Clear search input" class="search-clear-btn s-224b51" id="searchClearBtn" type="button">
+<i class="fas fa-times"></i>
+</button>
+<button aria-label="Close search" class="search-close-btn" id="searchCloseBtn" type="button">
+<span class="esc-badge">ESC</span>
+</button>
+</div>
+<div class="search-results-container">
+<div class="search-summary s-224b51" id="searchResultsSummary"></div>
+<ul class="search-results-list" id="searchResultsList"></ul>
+<div class="search-empty-state" id="searchEmptyState">
+<i class="fas fa-search s-967bc0"></i>
+<p>Type keywords to search across articles, audio downloads, and topic hubs.</p>
+<div class="search-quick-tags">
+<span>Popular:</span>
+<button class="quick-tag-btn" data-act="click:a37040b96" type="button">Climate</button>
+<button class="quick-tag-btn" data-act="click:aa038cd0b" type="button">AI</button>
+<button class="quick-tag-btn" data-act="click:a61bec4c8" type="button">Phone</button>
+<button class="quick-tag-btn" data-act="click:ab64da772" type="button">Music</button>
+<button class="quick-tag-btn" data-act="click:a3eb2e998" type="button">Productivity</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src="../assets/js/common/header-search.js"></script>
+<!-- Main Content Area -->
+<main>
+<!-- Sports Editorial Headline Banner -->
+<section class="breaking-news s-caf30b">
+<div class="container breaking-container">
+<div class="breaking-label s-765791">HEADLINE</div>
+<div class="breaking-text">
+<div class="breaking-text-content">Champions League: Northfield United completes sensational comeback against Riverside City to book European Final place!</div>
+</div>
+</div>
+</section>
+<!-- Page Header -->
+<section class="page-header">
+<div class="container">
+<span class="post-category s-134f29">World Athletics &amp; Stadiums</span>
+<h1>Sports &amp; Arena Coverage</h1>
+<p>In-depth sports reporting, post-match breakdowns, tactical analysis, transfer markets, and exclusive athlete profiles across global leagues.</p>
+</div>
+</section><!-- HERO SLIDER (categoryHero): rotates every 3 seconds. Edit the slides here; speed = data-interval (milliseconds) -->
+<section class="hero-slider-section" id="categoryHero"><div class="container"><h2 class="hero-slider-title"><i class="fas fa-fire"></i> Top 5 trending in Sports</h2><div aria-label="Top trending sports articles" aria-roledescription="carousel" class="hero-slider" data-hero-slider="" data-interval="3000" role="region">
+<div class="hero-slider-frame">
+<div class="hero-slider-track">
+<a aria-label="1 of 5: Late Winner Sends United Through to the Final in Dramatic Fashion" aria-roledescription="slide" class="hero-slide" href="../posts/united-late-winner/index.html" role="group">
+<img alt="Football Stadium Match Celebration" decoding="async" src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-fire"></i> Trending #1 · Champions League • Match Report</span><h2 class="hero-slide-title">Late Winner Sends United Through to the Final in Dramatic Fashion</h2><p class="hero-slide-text">A stoppage-time strike sealed a remarkable comeback from two goals down, capping one of the most thrilling semi-finals in recent memory.</p><span class="hero-slide-cta">Read story <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="2 of 5: Overtime Thriller Levels the Finals Series at 2-2" aria-roledescription="slide" class="hero-slide" href="../posts/united-late-winner/index.html" role="group">
+<img alt="Basketball Finals Game" decoding="async" src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-fire"></i> Trending #2 · Playoffs • Finals</span><h2 class="hero-slide-title">Overtime Thriller Levels the Finals Series at 2-2</h2><p class="hero-slide-text">A clutch step-back three-pointer with 1.4 seconds remaining forced double overtime, where the home squad held on for an electric triumph.</p><span class="hero-slide-cta">Read story <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="3 of 5: Five-Set Baseline Epic Sends 21-Year-Old Qualifier to First Major Semi-Final" aria-roledescription="slide" class="hero-slide" href="index.html?tab=tennis" role="group">
+<img alt="Tennis Court Grand Slam" decoding="async" src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-fire"></i> Trending #3 · Grand Slam Championship</span><h2 class="hero-slide-title">Five-Set Baseline Epic Sends 21-Year-Old Qualifier to First Major Semi-Final</h2><p class="hero-slide-text">After four hours and thirty-eight minutes of unrelenting rallies under the sun, the young qualifier completed the biggest upset of the tennis calendar.</p><span class="hero-slide-cta">Read story <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="4 of 5: Pit Strategy Masterclass Delivers Shock Wet-Weather Victory" aria-roledescription="slide" class="hero-slide" href="index.html?tab=motorsport" role="group">
+<img alt="Racing Car on Track" decoding="async" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-fire"></i> Trending #4 · Grand Prix • Race Report</span><h2 class="hero-slide-title">Pit Strategy Masterclass Delivers Shock Wet-Weather Victory</h2><p class="hero-slide-text">A daring early undercut to intermediate compound tyres in torrential rain propelled the underdogs onto the top step of the podium.</p><span class="hero-slide-cta">Read story <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="5 of 5: World Record Shattered in Stunning 400m Diamond League Sprint" aria-roledescription="slide" class="hero-slide" href="index.html?tab=athletics" role="group">
+<img alt="Running Track Record" decoding="async" src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-fire"></i> Trending #5 · Track &amp; Field • World Record</span><h2 class="hero-slide-title">World Record Shattered in Stunning 400m Diamond League Sprint</h2><p class="hero-slide-text">A masterfully paced acceleration around the top curve and an explosive final straight rewrote the global record books before a roaring stadium.</p><span class="hero-slide-cta">Read story <i class="fas fa-arrow-right"></i></span></span>
+</a>
+</div>
+<span aria-hidden="true" class="hero-counter">1 / 5</span>
+<button aria-label="Previous slide" class="hero-nav prev" type="button"><i class="fas fa-chevron-left"></i></button>
+<button aria-label="Next slide" class="hero-nav next" type="button"><i class="fas fa-chevron-right"></i></button>
+<div class="hero-slider-bar"><div class="hero-dots"><button aria-label="Show slide 1" class="hero-dot" type="button"></button><button aria-label="Show slide 2" class="hero-dot" type="button"></button><button aria-label="Show slide 3" class="hero-dot" type="button"></button><button aria-label="Show slide 4" class="hero-dot" type="button"></button><button aria-label="Show slide 5" class="hero-dot" type="button"></button></div><button aria-label="Pause automatic rotation" class="hero-play" type="button"><i class="fas fa-pause"></i></button></div>
+</div>
+</div></div></section>
+<!-- Sports Main Content -->
+<section class="sports-content s-b73516">
+<div class="container">
+<!-- Sports Navigation Tabs -->
+<div class="sports-tabs" id="sportsTabs">
+<div class="tab active" data-tab="football"><i class="fas fa-futbol s-d1d21b"></i> Football</div>
+<div class="tab" data-tab="basketball"><i class="fas fa-basketball-ball s-d1d21b"></i> Basketball</div>
+<div class="tab" data-tab="tennis"><i class="fas fa-table-tennis s-d1d21b"></i> Tennis</div>
+<div class="tab" data-tab="motorsport"><i class="fas fa-flag-checkered s-d1d21b"></i> Motorsport</div>
+<div class="tab" data-tab="athletics"><i class="fas fa-running s-d1d21b"></i> Athletics</div>
+</div>
+<!-- Main Content & Sidebar Grid -->
+<div class="news-container">
+<div class="news-main">
+<!-- ================= FOOTBALL TAB CONTENT ================= -->
+<div class="tab-content active" id="tab-football">
+<!-- Featured Football Card -->
+<article class="news-card featured s-656f97">
+<div class="news-image">
+<img alt="Football Stadium Match Celebration" loading="lazy" src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+</div>
+<div class="news-content">
+<span class="post-category s-c54ee5">Champions League • Match Report</span>
+<h2 class="news-title"><a href="../posts/united-late-winner/index.html">Late Winner Sends United Through to the Final in Dramatic Fashion</a></h2>
+<p class="news-date">June 24, 2026 • By <a class="byline-link" href="../author/daniel-okafor/index.html">Daniel Okafor</a> • 6 min read</p>
+<p class="s-18eb93">A stoppage-time strike sealed a remarkable comeback from two goals down, capping one of the most thrilling semi-finals in recent memory.</p>
+<a class="btn btn-green" href="../posts/united-late-winner/index.html">Read Full Match Report</a>
+</div>
+</article>
+<!-- Football Grid -->
+<div class="sports-grid">
+<div class="news-card">
+<div class="news-image s-280fdb">
+<img alt="Transfer News" loading="lazy" src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category s-e04aa3">Transfers</span>
+<h3 class="s-1e7619"><a href="../posts/united-late-winner/index.html">Record-Breaking Deal Agreed for Star Midfielder</a></h3>
+<p class="news-date">June 22, 2026 • 4 min read • By <a class="byline-link" href="../author/daniel-okafor/index.html">Daniel Okafor</a></p>
+</div>
+</div>
+<div class="news-card">
+<div class="news-image s-280fdb">
+<img alt="League Table" loading="lazy" src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category s-162aca">Domestic League</span>
+<h3 class="s-1e7619"><a href="../posts/united-late-winner/index.html">Title Race Tightens as Top Three Drop Points</a></h3>
+<p class="news-date">June 21, 2026 • 5 min read • By <a class="byline-link" href="../author/daniel-okafor/index.html">Daniel Okafor</a></p>
+</div>
+</div>
+<div class="news-card">
+<div class="news-image s-280fdb">
+<img alt="Manager Press Conference" loading="lazy" src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category s-e00d0a">Tactics</span>
+<h3 class="s-1e7619"><a href="../posts/united-late-winner/index.html">Tactical Shift That Changed the Entire Season</a></h3>
+<p class="news-date">June 19, 2026 • 7 min read • By <a class="byline-link" href="../author/daniel-okafor/index.html">Daniel Okafor</a></p>
+</div>
+</div>
+</div>
+<!-- Athlete Spotlight -->
+<div class="athlete-spotlight">
+<div class="athlete-container">
+<div class="athlete-image">
+<img alt="Daniel Okafor Player of the Month" loading="lazy" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="athlete-info">
+<h3>Daniel Okafor</h3>
+<span class="athlete-tag">Player of the Month</span>
+<p class="athlete-bio">With 11 goals in his last eight appearances, Daniel Okafor has become the most feared forward in European football. His blend of clinical positioning, explosive burst, and composure under pressure has electrified the title race.</p>
+<div class="athlete-stats">
+<div class="stat">
+<div class="stat-value">24</div>
+<div class="stat-label">Goals</div>
+</div>
+<div class="stat">
+<div class="stat-value">9</div>
+<div class="stat-label">Assists</div>
+</div>
+<div class="stat">
+<div class="stat-value">8.7</div>
+<div class="stat-label">Avg Rating</div>
+</div>
+</div>
+<a class="btn btn-green" href="../posts/united-late-winner/index.html">Read Player Profile</a>
+</div>
+</div>
+</div>
+<!-- Upcoming Fixtures -->
+<div class="fixtures-section">
+<h3 class="section-title">Upcoming Fixtures</h3>
+<ul class="fixtures-list">
+<li class="fixture-item">
+<div class="fixture-date">Sat, July 1</div>
+<div class="fixture-match">Northfield United vs Riverside City</div>
+<div class="fixture-venue">Northfield Arena, 17:30</div>
+</li>
+<li class="fixture-item">
+<div class="fixture-date">Sun, July 2</div>
+<div class="fixture-match">Real Marbella vs Costa del Sol</div>
+<div class="fixture-venue">Estadio del Mar, 20:00</div>
+</li>
+<li class="fixture-item">
+<div class="fixture-date">Tue, July 4</div>
+<div class="fixture-match">Milano FC vs Torino Athletic</div>
+<div class="fixture-venue">San Vittorio, 19:45</div>
+</li>
+</ul>
+</div>
+</div>
+<!-- ================= BASKETBALL TAB CONTENT ================= -->
+<div class="tab-content s-224b51" id="tab-basketball">
+<article class="news-card featured s-656f97">
+<div class="news-image">
+<img alt="Basketball Finals Game" loading="lazy" src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+</div>
+<div class="news-content">
+<span class="post-category s-162aca">Playoffs • Finals</span>
+<h2 class="news-title"><a href="../posts/united-late-winner/index.html">Overtime Thriller Levels the Finals Series at 2-2</a></h2>
+<p class="news-date">June 23, 2026 • 5 min read • By <a class="byline-link" href="../author/daniel-okafor/index.html">Daniel Okafor</a></p>
+<p class="s-18eb93">A clutch step-back three-pointer with 1.4 seconds remaining forced double overtime, where the home squad held on for an electric triumph.</p>
+<a class="btn btn-orange" href="../posts/united-late-winner/index.html">Game Breakdown</a>
+</div>
+</article>
+<div class="sports-grid">
+<div class="news-card">
+<div class="news-image s-280fdb">
+<img alt="Basketball Training" loading="lazy" src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category s-e04aa3">Draft Combine</span>
+<h3 class="s-1e7619">Top Prospects Shine at Pre-Draft Combine</h3>
+<p class="news-date">June 21, 2026</p>
+</div>
+</div>
+<div class="news-card">
+<div class="news-image s-280fdb">
+<img alt="Basketball Arena" loading="lazy" src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category s-c54ee5">Analysis</span>
+<h3 class="s-1e7619">How Modern Zone Schemes Counter Perimeter Spacing</h3>
+<p class="news-date">June 18, 2026</p>
+</div>
+</div>
+<div class="news-card">
+<div class="news-image s-280fdb">
+<img alt="Basketball Court" loading="lazy" src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category s-41ff53">Injury Update</span>
+<h3 class="s-1e7619">All-Star Point Guard Cleared for Crucial Game 5</h3>
+<p class="news-date">June 16, 2026</p>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= TENNIS TAB CONTENT ================= -->
+<div class="tab-content s-224b51" id="tab-tennis">
+<article class="news-card featured s-656f97">
+<div class="news-image">
+<img alt="Tennis Court Grand Slam" loading="lazy" src="https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+</div>
+<div class="news-content">
+<span class="post-category s-c54ee5">Grand Slam Championship</span>
+<h2 class="news-title">Five-Set Baseline Epic Sends 21-Year-Old Qualifier to First Major Semi-Final</h2>
+<p class="news-date">June 22, 2026 • 5 min read</p>
+<p class="s-18eb93">After four hours and thirty-eight minutes of unrelenting rallies under the sun, the young qualifier completed the biggest upset of the tennis calendar.</p>
+<a class="btn btn-green" href="index.html">View Tournament Draw</a>
+</div>
+</article>
+<div class="sports-grid">
+<div class="news-card">
+<div class="news-image s-280fdb">
+<img alt="Tennis Serve" loading="lazy" src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category s-e04aa3">Rankings</span>
+<h3 class="s-1e7619">World Number One Ranking Battles Head to Centre Court</h3>
+<p class="news-date">June 20, 2026</p>
+</div>
+</div>
+<div class="news-card">
+<div class="news-image s-280fdb">
+<img alt="Tennis Stadium" loading="lazy" src="https://images.unsplash.com/photo-1530915365347-e35b749a0381?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category s-e00d0a">Technique</span>
+<h3 class="s-1e7619">The Tactical Return of the Serve-and-Volley Masterclass</h3>
+<p class="news-date">June 17, 2026</p>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= MOTORSPORT TAB CONTENT ================= -->
+<div class="tab-content s-224b51" id="tab-motorsport">
+<article class="news-card featured s-656f97">
+<div class="news-image">
+<img alt="Racing Car on Track" loading="lazy" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+</div>
+<div class="news-content">
+<span class="post-category s-41ff53">Grand Prix • Race Report</span>
+<h2 class="news-title">Pit Strategy Masterclass Delivers Shock Wet-Weather Victory</h2>
+<p class="news-date">June 21, 2026 • 5 min read</p>
+<p class="s-18eb93">A daring early undercut to intermediate compound tyres in torrential rain propelled the underdogs onto the top step of the podium.</p>
+<a class="btn s-bdb646" href="index.html">Read GP Debrief</a>
+</div>
+</article>
+<div class="sports-grid">
+<div class="news-card">
+<div class="news-image s-280fdb">
+<img alt="Race Track" loading="lazy" src="https://images.unsplash.com/photo-1541348263662-e068662d82af?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category s-162aca">Qualifying</span>
+<h3 class="s-1e7619">Pole Position Secured by Barely 0.032 Seconds</h3>
+<p class="news-date">June 20, 2026</p>
+</div>
+</div>
+<div class="news-card">
+<div class="news-image s-280fdb">
+<img alt="Motorsport paddock" loading="lazy" src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category s-e04aa3">Driver Market</span>
+<h3 class="s-1e7619">Championship Contender Signs Multi-Year Contract Extension</h3>
+<p class="news-date">June 18, 2026</p>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= ATHLETICS TAB CONTENT ================= -->
+<div class="tab-content s-224b51" id="tab-athletics">
+<article class="news-card featured s-656f97">
+<div class="news-image">
+<img alt="Running Track Record" loading="lazy" src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80"/>
+</div>
+<div class="news-content">
+<span class="post-category s-e04aa3">Track &amp; Field • World Record</span>
+<h2 class="news-title">World Record Shattered in Stunning 400m Diamond League Sprint</h2>
+<p class="news-date">June 20, 2026 • 4 min read</p>
+<p class="s-18eb93">A masterfully paced acceleration around the top curve and an explosive final straight rewrote the global record books before a roaring stadium.</p>
+<a class="btn" href="index.html">View Lap Telemetry</a>
+</div>
+</article>
+<div class="sports-grid">
+<div class="news-card">
+<div class="news-image s-280fdb">
+<img alt="Marathon" loading="lazy" src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category s-c54ee5">Marathon</span>
+<h3 class="s-1e7619">Course Record Broken at City Marathon by Two Minutes</h3>
+<p class="news-date">June 18, 2026</p>
+</div>
+</div>
+<div class="news-card">
+<div class="news-image s-280fdb">
+<img alt="Athlete Training" loading="lazy" src="https://images.unsplash.com/photo-1571008887538-b36bb32f4571?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="news-content s-35ff74">
+<span class="post-category s-162aca">High Performance</span>
+<h3 class="s-1e7619">Inside the Biomechanical Lab of Olympic Sprinters</h3>
+<p class="news-date">June 15, 2026</p>
+</div>
+</div>
+</div>
+</div>
+</div><!-- AD SLOT category-1: configure in assets/js/common/ads-config.js --><aside aria-label="Advertisement" class="ad-slot" data-ad-slot="category-1"><span class="ad-slot-label">Advertisement</span><div class="ad-slot-body"></div></aside>
+<!-- Sports Sidebar -->
+<aside class="news-sidebar">
+<div class="sidebar-widget">
+<h3 class="sidebar-title">Trending in Sports</h3>
+<ul class="trending-list">
+<li class="trending-item">
+<a class="trending-title" href="../posts/united-late-winner/index.html">Late Winner Sends United Through to Champions League Final</a>
+<div class="trending-meta"><span>Football</span> • <span>42.1K reads</span></div>
+</li>
+<li class="trending-item">
+<a class="trending-title" href="index.html?tab=basketball">Playoff Finals Deadlocked 2-2 After Overtime Drama</a>
+<div class="trending-meta"><span>Basketball</span> • <span>19.3K reads</span></div>
+</li>
+<li class="trending-item">
+<a class="trending-title" href="index.html?tab=tennis">21-Year-Old Qualifier Advances to Major Semi-Final</a>
+<div class="trending-meta"><span>Tennis</span> • <span>15.7K reads</span></div>
+</li>
+<li class="trending-item">
+<a class="trending-title" href="index.html?tab=motorsport">Underdog Strategy Clinches Wet Weather Grand Prix</a>
+<div class="trending-meta"><span>Motorsport</span> • <span>12.4K reads</span></div>
+</li>
+</ul>
+</div>
+<div class="sidebar-widget">
+<h3 class="sidebar-title">Upcoming Tournaments</h3>
+<ul class="trending-list">
+<li class="trending-item">
+<div class="s-38d261">July 1, 2026</div>
+<div class="s-db1172">Champions League Final — National Stadium</div>
+</li>
+<li class="trending-item">
+<div class="s-45661b">July 2, 2026</div>
+<div class="s-db1172">Coastal Grand Prix — Marina Circuit</div>
+</li>
+<li class="trending-item">
+<div class="s-0dc538">July 8, 2026</div>
+<div class="s-db1172">National Athletics Championships — Olympic Stadium</div>
+</li>
+</ul>
+</div>
+<div class="sidebar-widget">
+<h3 class="sidebar-title">Sports Digest</h3>
+<p class="s-208333">
+                        Get daily match previews, tactical analysis, transfer updates, and fixture schedules delivered each morning.
+                    </p>
+<form data-act="submit:a574d31c4">
+<input class="form-control s-5aab2b" placeholder="Your email address" required="" type="email"/>
+<button class="btn btn-green s-199b6f" type="submit">Subscribe to Sports</button>
+</form>
+</div>
+</aside>
+</div>
+<!-- AD SLOT category-2: configure in assets/js/common/ads-config.js --><aside aria-label="Advertisement" class="ad-slot" data-ad-slot="category-2"><span class="ad-slot-label">Advertisement</span><div class="ad-slot-body"></div></aside></div>
+</section>
+<!-- Sports Tab Switching Script -->
+<script src="../assets/js/pages/sports.js"></script>
+</main>
+<!-- Dynamic Footer -->
+<!-- Dynamic Footer Component -->
+<footer>
+<div class="container">
+<div class="footer-container">
+<!-- Brand Column -->
+<div class="footer-col">
+<a class="logo s-1e4789" href="../index.html">
+<div class="logo-icon s-b4f996">VS</div>
+<div class="logo-text s-33e85a">Viral Son</div>
+</a>
+<p class="s-88f670">
+                    Your trusted destination for trending news, deep-dive technology insights, lifestyle guides, entertainment culture, and vibrant community discussions.
+                </p>
+<div class="social-links">
+<a aria-label="Facebook" class="social-link" href="https://facebook.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-facebook-f"></i></a>
+<a aria-label="Twitter" class="social-link" href="https://twitter.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-twitter"></i></a>
+<a aria-label="Instagram" class="social-link" href="https://instagram.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-instagram"></i></a>
+<a aria-label="LinkedIn" class="social-link" href="https://linkedin.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+</div>
+</div>
+<!-- Quick Links Column -->
+<div class="footer-col">
+<h3>Quick Links</h3>
+<ul class="footer-links">
+<li class="footer-link"><a href="../index.html">Home</a></li>
+<li class="footer-link"><a href="../news/index.html">News</a></li>
+<li class="footer-link"><a href="../entertainment/index.html">Entertainment</a></li>
+<li class="footer-link"><a href="../technology/index.html">Technology</a></li>
+<li class="footer-link"><a href="index.html">Sports</a></li>
+<li class="footer-link"><a href="../lifestyle/index.html">Lifestyle</a></li>
+<li class="footer-link"><a href="../community/index.html">Community Hub</a></li>
+<li class="footer-link"><a href="../about/index.html">About Us</a></li>
+<li class="footer-link"><a href="../contact/index.html">Contact Us</a></li>
+<li class="footer-link"><a href="../terms/index.html">Terms &amp; Conditions</a></li>
+</ul>
+</div>
+<!-- Dynamic Category Column -->
+<div class="footer-col">
+<h3>Sports Categories</h3>
+<ul class="footer-links">
+<li class="footer-link"><a href="../posts/united-late-winner/index.html">Champions League</a></li>
+<li class="footer-link"><a href="index.html?tab=football">Football Coverage</a></li>
+<li class="footer-link"><a href="index.html?tab=basketball">Basketball Playoffs</a></li>
+<li class="footer-link"><a href="index.html?tab=tennis">Grand Slam Tennis</a></li>
+<li class="footer-link"><a href="index.html?tab=motorsport">Motorsport &amp; GP</a></li>
+</ul>
+</div>
+<!-- Contact & Newsletter Column -->
+<div class="footer-col">
+<h3>Contact &amp; Updates</h3>
+<p class="s-4b9d27">
+<strong>Department:</strong>
+<a class="email-link" data-email="info@viralson.com" href="../mail/index.html?to=info%40viralson.com" title="Write an email to info@viralson.com">info@viralson.com</a>
+</p>
+<p class="s-c55fa2">
+                    Get curated daily digests and viral stories delivered straight to your inbox.
+                </p>
+<!-- MAILCHIMP SPACE (footer form): connects through assets/js/common/mailchimp.js --><form class="footer-form" data-mailchimp="footer" novalidate="">
+<div class="form-group s-c8b354">
+<input class="form-control s-01105b" placeholder="Enter your email" required="" type="email"/>
+</div>
+<button class="btn s-56311e" type="submit">Subscribe Now</button>
+<p aria-live="polite" class="mc-status"></p></form>
+</div>
+</div>
+<div class="copyright">
+<p>© <span id="footerCurrentYear">2026</span> Viral Son. All rights reserved. Powered by <a class="powered-by" href="#" title="Colony Core">Colony Core</a><!-- PUT THE COLONY CORE WEBSITE ADDRESS IN THE href OF THE LINK ABOVE --></p>
+</div>
+</div>
+</footer>
+<!-- Auto-Update Yearly Date Script -->
+<script src="../assets/js/common/footer-year.js"></script>
+<!-- Sitewide Newsletter Popup Modal -->
+<!-- Triggered Newsletter Signup Modal with Blur Backdrop & Theme Matching -->
+<div aria-hidden="true" aria-modal="true" class="newsletter-modal-backdrop s-224b51" id="newsletterModalBackdrop" role="dialog">
+<div class="newsletter-modal-card" id="newsletterModalCard">
+<!-- Prominent Close Button -->
+<button aria-label="Close newsletter popup" class="newsletter-close-btn" id="newsletterCloseBtn" title="Close (ESC)" type="button">
+<i class="fas fa-times"></i>
+</button>
+<!-- Badge -->
+<div class="newsletter-modal-badge">
+<i class="fas fa-bolt s-2b449c"></i> Daily Viral Dispatch
+        </div>
+<h3 class="newsletter-modal-title">Stay Ahead of the Curve</h3>
+<p class="newsletter-modal-desc">
+            Get our editors' top investigative scoops, breaking tech &amp; sports reports, and cultural premieres delivered directly to your inbox every morning.
+        </p>
+<!-- Newsletter Submission Form -->
+<!-- MAILCHIMP SPACE (popup form): connects through assets/js/common/mailchimp.js --><form class="newsletter-modal-form" data-mailchimp-popup="1" id="newsletterModalForm">
+<div class="newsletter-input-group">
+<input autocomplete="email" class="newsletter-modal-input" id="newsletterModalEmail" placeholder="Enter your email address" required="" type="email"/>
+<button class="btn newsletter-modal-submit" id="newsletterModalSubmit" type="submit">
+<span>Subscribe Free</span>
+<i class="fas fa-arrow-right s-6ec01b"></i>
+</button>
+</div>
+<p class="newsletter-privacy-note">
+<i class="fas fa-shield-alt s-cc1bc0"></i> Zero spam. One-click unsubscribe anytime.
+            </p>
+</form>
+<!-- Success Confirmation State (shown post-submit) -->
+<div class="newsletter-success-state s-224b51" id="newsletterSuccessState">
+<i class="fas fa-check-circle s-dec378"></i>
+<h4 class="s-b03426">Welcome to Viral Son!</h4>
+<p class="s-16eec0">You're on the VIP list. We've queued your first morning briefing.</p>
+</div>
+</div>
+</div>
+<script src="../assets/js/common/newsletter-popup.js"></script>
+<script src="../assets/js/common/mailchimp.js"></script>
+<script src="../assets/js/common/inline-actions.js"></script><script src="../assets/js/common/ads-config.js"></script><script src="../assets/js/common/ad-slots.js"></script><script src="../assets/js/common/nav-more.js"></script><script src="../assets/js/common/hero-slider.js"></script></body>
+</html>

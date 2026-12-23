@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+
+<html data-root="../" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Community Hub | Viral Son</title>
+<meta content="Join the Viral Son community to discuss trending topics, share insights, and connect with global thinkers." name="description"/>
+<!-- OpenGraph Metadata -->
+<meta content="Community Hub | Viral Son" property="og:title"/>
+<meta content="Join the Viral Son community to discuss trending topics, share insights, and connect with global thinkers." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://viralson.com/community/" property="og:url"/>
+<!-- Font Awesome -->
+<link href="../assets/css/common/icons.css" rel="stylesheet"/>
+<!-- Master Stylesheet -->
+<link href="../assets/css/common/style.css" rel="stylesheet"/><link href="../assets/css/pages/community.css" rel="stylesheet"/>
+<!-- Theme Initialization to prevent FOUC -->
+<script src="../assets/js/common/theme-init.js"></script>
+</head>
+<body class="">
+<!-- Global Reusable Page Loader -->
+<!-- Reusable Page Loader Component -->
+<div class="page-loader" id="pageLoader">
+<div class="vs-logo">VS</div>
+<div class="loading-lines">
+<div class="line"></div>
+<div class="line"></div>
+<div class="line"></div>
+<div class="line"></div>
+</div>
+</div>
+<script src="../assets/js/common/page-loader.js"></script>
+<!-- Dynamic Header -->
+<!-- Header Component with Search, Dark Mode & Navigation -->
+<header>
+<div class="container header-container">
+<a class="logo" href="../index.html">
+<div class="logo-icon">VS</div>
+<div class="logo-text">Viral Son</div>
+</a>
+<!-- Desktop Navigation -->
+<nav class="nav-wrapper">
+<ul class="nav-menu" id="navMenu">
+<li><a class="nav-link" href="../index.html">Home</a></li>
+<li><a class="nav-link" href="../news/index.html">News</a></li>
+<li><a class="nav-link" href="../entertainment/index.html">Entertainment</a></li>
+<li><a class="nav-link" href="../technology/index.html">Technology</a></li>
+<li><a class="nav-link" href="../sports/index.html">Sports</a></li>
+<li><a class="nav-link" href="../lifestyle/index.html">Lifestyle</a></li>
+<li><a class="nav-link active" href="index.html">Community</a></li>
+<li><a class="nav-link" href="../about/index.html">About</a></li>
+<li><a class="nav-link" href="../contact/index.html">Contact</a></li>
+</ul>
+</nav>
+<!-- Header Actions: Search, Dark Mode, Mobile Toggle -->
+<div class="header-actions">
+<!-- Search Button -->
+<button aria-label="Open search dialog" class="action-btn search-trigger" id="searchOpenBtn" title="Search site (Press /)">
+<i class="fas fa-search"></i>
+<span class="search-hint">Search...</span>
+</button>
+<!-- Dark Mode Toggle Button -->
+<button aria-label="Toggle dark mode" class="action-btn theme-toggle" id="themeToggleBtn" title="Toggle dark/light mode">
+<i class="fas fa-moon" id="themeIcon"></i>
+</button>
+<!-- Mobile Menu Toggle Button -->
+<button aria-label="Toggle mobile menu" class="mobile-menu-btn" id="mobileMenuBtn">
+<i class="fas fa-bars" id="menuIcon"></i>
+</button>
+</div>
+</div>
+</header>
+<!-- Site-Wide Search Modal Overlay -->
+<div aria-hidden="true" aria-modal="true" class="search-modal-backdrop" id="searchModal" role="dialog">
+<div class="search-modal-card">
+<div class="search-input-wrapper">
+<i class="fas fa-search search-input-icon"></i>
+<input autocomplete="off" class="search-input" id="searchInput" placeholder="Search news, tech, music, guides, topics..." type="text"/>
+<button aria-label="Clear search input" class="search-clear-btn s-224b51" id="searchClearBtn" type="button">
+<i class="fas fa-times"></i>
+</button>
+<button aria-label="Close search" class="search-close-btn" id="searchCloseBtn" type="button">
+<span class="esc-badge">ESC</span>
+</button>
+</div>
+<div class="search-results-container">
+<div class="search-summary s-224b51" id="searchResultsSummary"></div>
+<ul class="search-results-list" id="searchResultsList"></ul>
+<div class="search-empty-state" id="searchEmptyState">
+<i class="fas fa-search s-967bc0"></i>
+<p>Type keywords to search across articles, audio downloads, and topic hubs.</p>
+<div class="search-quick-tags">
+<span>Popular:</span>
+<button class="quick-tag-btn" data-act="click:a37040b96" type="button">Climate</button>
+<button class="quick-tag-btn" data-act="click:aa038cd0b" type="button">AI</button>
+<button class="quick-tag-btn" data-act="click:a61bec4c8" type="button">Phone</button>
+<button class="quick-tag-btn" data-act="click:ab64da772" type="button">Music</button>
+<button class="quick-tag-btn" data-act="click:a3eb2e998" type="button">Productivity</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src="../assets/js/common/header-search.js"></script>
+<!-- Main Content Area -->
+<main>
+<!-- Page Header -->
+<section class="page-header">
+<div class="container">
+<span class="post-category s-25f7e0">Voices &amp; Discussions</span>
+<h1>Community Hub</h1>
+<p>A vibrant, moderated space where readers, creators, and experts exchange perspectives on modern culture, technology, and society.</p>
+<a class="btn viral-team-btn" href="../author/index.html"><i class="fas fa-users"></i> Meet the Viral Team</a></div>
+</section><!-- HERO SLIDER (pageHero): rotates every 3 seconds. Edit the slides here; speed = data-interval (milliseconds) -->
+<section class="hero-slider-section" id="pageHero"><div class="container"><h2 class="hero-slider-title"><i class="fas fa-images"></i> Life in the Community</h2><div aria-label="Life in the Community" aria-roledescription="carousel" class="hero-slider" data-hero-slider="" data-interval="3000" role="region">
+<div class="hero-slider-frame">
+<div class="hero-slider-track">
+<a aria-label="1 of 5: Fans &amp; Festivals" aria-roledescription="slide" class="hero-slide" href="../entertainment/index.html" role="group">
+<img alt="Fans &amp; Festivals" decoding="async" src="https://images.unsplash.com/photo-1489599809505-7c8e1c8bfc26?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><h2 class="hero-slide-title">Fans &amp; Festivals</h2><p class="hero-slide-text">Share the moments that make live music unforgettable.</p><span class="hero-slide-cta">Open <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="2 of 5: Match Day Together" aria-roledescription="slide" class="hero-slide" href="../sports/index.html" role="group">
+<img alt="Match Day Together" decoding="async" src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><h2 class="hero-slide-title">Match Day Together</h2><p class="hero-slide-text">Debate the results with supporters from everywhere.</p><span class="hero-slide-cta">Open <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<div aria-label="3 of 5: Creators &amp; Readers" aria-roledescription="slide" class="hero-slide" role="group">
+<img alt="Creators &amp; Readers" decoding="async" src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><h2 class="hero-slide-title">Creators &amp; Readers</h2><p class="hero-slide-text">A place where stories start conversations.</p></span>
+</div>
+<a aria-label="4 of 5: Meet the Team" aria-roledescription="slide" class="hero-slide" href="../author/index.html" role="group">
+<img alt="Meet the Team" decoding="async" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><h2 class="hero-slide-title">Meet the Team</h2><p class="hero-slide-text">The writers and editors are part of the conversation too.</p><span class="hero-slide-cta">Open <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="5 of 5: Mindful Living Circle" aria-roledescription="slide" class="hero-slide" href="../lifestyle/index.html" role="group">
+<img alt="Mindful Living Circle" decoding="async" src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><h2 class="hero-slide-title">Mindful Living Circle</h2><p class="hero-slide-text">Habits, wellbeing and slow living, shared.</p><span class="hero-slide-cta">Open <i class="fas fa-arrow-right"></i></span></span>
+</a>
+</div>
+<span aria-hidden="true" class="hero-counter">1 / 5</span>
+<button aria-label="Previous slide" class="hero-nav prev" type="button"><i class="fas fa-chevron-left"></i></button>
+<button aria-label="Next slide" class="hero-nav next" type="button"><i class="fas fa-chevron-right"></i></button>
+<div class="hero-slider-bar"><div class="hero-dots"><button aria-label="Show slide 1" class="hero-dot" type="button"></button><button aria-label="Show slide 2" class="hero-dot" type="button"></button><button aria-label="Show slide 3" class="hero-dot" type="button"></button><button aria-label="Show slide 4" class="hero-dot" type="button"></button><button aria-label="Show slide 5" class="hero-dot" type="button"></button></div><button aria-label="Pause automatic rotation" class="hero-play" type="button"><i class="fas fa-pause"></i></button></div>
+</div>
+</div></div></section>
+<!-- Official Community Platform Hubs (Reddit, Telegram, WhatsApp) -->
+<section class="community-platforms-section s-4458cf">
+<div class="container">
+<div class="s-624910">
+<span class="post-category s-c230a2">Connect Everywhere</span>
+<h2 class="section-title center s-5aab2b">Official Live Channels &amp; Communities</h2>
+<p class="s-4e2948">
+                Join the conversation where you feel most at home. Connect directly with our editors, debate trending stories in real-time, and get exclusive community briefings across Reddit, Telegram, and WhatsApp.
+            </p>
+</div>
+<div class="community-channels-grid">
+<!-- Reddit Channel Card -->
+<div class="community-channel-card reddit-card">
+<div class="channel-card-top">
+<div class="channel-icon-badge reddit-icon-badge">
+<i class="fab fa-reddit-alien"></i>
+</div>
+<div class="channel-badge reddit-badge">
+<span class="pulse-dot reddit-dot"></span> Active Subreddit
+                    </div>
+</div>
+<h3 class="channel-title">Reddit Community</h3>
+<div class="channel-handle">r/viralson</div>
+<p class="channel-description">
+                    Engage in deep-dive threads, upvote community stories, participate in weekly editor AMAs, and debate the latest breaking tech &amp; culture topics.
+                </p>
+<div class="channel-meta-features">
+<span><i class="fas fa-check-circle"></i> Weekly AMA Sessions</span>
+<span><i class="fas fa-check-circle"></i> Community Story Submissions</span>
+</div>
+<a aria-label="Join Viral Son on Reddit" class="btn btn-channel btn-reddit" href="https://reddit.com/r/viralson" rel="noopener noreferrer" target="_blank">
+<i class="fab fa-reddit-alien"></i>
+<span>Join Subreddit &amp; Community</span>
+<i class="fas fa-external-link-alt s-fa4903"></i>
+</a>
+</div>
+<!-- Telegram Channel Card -->
+<div class="community-channel-card telegram-card">
+<div class="channel-card-top">
+<div class="channel-icon-badge telegram-icon-badge">
+<i class="fab fa-telegram-plane"></i>
+</div>
+<div class="channel-badge telegram-badge">
+<span class="pulse-dot telegram-dot"></span> Instant Broadcast &amp; Chat
+                    </div>
+</div>
+<h3 class="channel-title">Telegram Channel</h3>
+<div class="channel-handle">@viralson</div>
+<p class="channel-description">
+                    Get breaking news alerts the second they break, audio dispatches, behind-the-scenes previews, and chat with members in our open discussion group.
+                </p>
+<div class="channel-meta-features">
+<span><i class="fas fa-check-circle"></i> Instant Breaking Alerts</span>
+<span><i class="fas fa-check-circle"></i> Open Discussion Group</span>
+</div>
+<a aria-label="Join Viral Son on Telegram" class="btn btn-channel btn-telegram" href="https://t.me/viralson" rel="noopener noreferrer" target="_blank">
+<i class="fab fa-telegram-plane"></i>
+<span>Join Telegram Channel &amp; Chat</span>
+<i class="fas fa-external-link-alt s-fa4903"></i>
+</a>
+</div>
+<!-- WhatsApp Channel Card -->
+<div class="community-channel-card whatsapp-card">
+<div class="channel-card-top">
+<div class="channel-icon-badge whatsapp-icon-badge">
+<i class="fab fa-whatsapp"></i>
+</div>
+<div class="channel-badge whatsapp-badge">
+<span class="pulse-dot whatsapp-dot"></span> Official Channel &amp; Group
+                    </div>
+</div>
+<h3 class="channel-title">WhatsApp Community</h3>
+<div class="channel-handle">Viral Son Official Channel &amp; VIP Group</div>
+<p class="channel-description">
+                    Direct curated daily digests, lossless sound bites, community polls, and exclusive VIP reader chat right inside your favorite messaging app.
+                </p>
+<div class="channel-meta-features">
+<span><i class="fas fa-check-circle"></i> Daily Curated Digests</span>
+<span><i class="fas fa-check-circle"></i> Interactive Polls &amp; Group</span>
+</div>
+<a aria-label="Join Viral Son on WhatsApp" class="btn btn-channel btn-whatsapp" href="https://whatsapp.com/channel/viralson" rel="noopener noreferrer" target="_blank">
+<i class="fab fa-whatsapp"></i>
+<span>Join WhatsApp Channel &amp; Group</span>
+<i class="fas fa-external-link-alt s-fa4903"></i>
+</a>
+</div>
+</div>
+</div>
+</section>
+<div class="container">
+<div class="community-layout s-a729d7">
+<div>
+<h2 class="section-title">Active Discussion Boards</h2>
+<div class="s-6a21f8">
+<div class="s-6026cf">
+<div class="s-915626">
+<span class="post-category tech">Tech Debate</span>
+<span class="s-bdec30"><i class="far fa-comments"></i> 148 replies</span>
+</div>
+<h3 class="s-fad98f"><a href="../posts/future-of-ai/index.html">Will autonomous agent workflows replace traditional SaaS interfaces by 2028?</a></h3>
+<p class="s-01b1cc">Community members weigh in on software automation, personal agent architectures, and enterprise adoption hurdles.</p>
+<div class="s-017ddc">
+<span>Started by <strong>@AlexCoder</strong></span>
+<span>Active 12m ago</span>
+</div>
+</div>
+<div class="s-46bbb3">
+<div class="s-915626">
+<span class="post-category news">Climate Action</span>
+<span class="s-bdec30"><i class="far fa-comments"></i> 92 replies</span>
+</div>
+<h3 class="s-fad98f"><a href="../posts/global-climate-summit/index.html">How local communities can participate in the newly announced conservation targets</a></h3>
+<p class="s-01b1cc">Sharing grassroots reforestation efforts, municipal solar cooperatives, and water harvesting models.</p>
+<div class="s-017ddc">
+<span>Started by <strong>@EcoLeader</strong></span>
+<span>Active 1h ago</span>
+</div>
+</div>
+<div class="s-ebacee">
+<div class="s-915626">
+<span class="post-category ent">Music Producers</span>
+<span class="s-bdec30"><i class="far fa-comments"></i> 64 replies</span>
+</div>
+<h3 class="s-fad98f"><a href="../download/music/index.html">Stem remix contest: "Midnight Whispers" acoustic tracks available</a></h3>
+<p class="s-01b1cc">Download raw audio stems and submit your electronic or orchestral remix before the end of the month.</p>
+<div class="s-017ddc">
+<span>Started by <strong>@AuroraAudio</strong></span>
+<span>Active 3h ago</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Join / Guidelines Sidebar -->
+<div>
+<!-- Account Creation Panel (Labeled Coming Soon) -->
+<div class="sidebar-widget account-creation-panel s-ed5818">
+<div class="coming-soon-banner">
+<span class="coming-soon-pill">
+<i class="fas fa-lock s-606efc"></i> Coming Soon
+                    </span>
+</div>
+<h3 class="sidebar-title s-5b5248">Join Member Ranks</h3>
+<p class="s-e5c12d">
+                    Member accounts and personalized contributor dashboards are <strong>currently under development</strong>. Join our official Reddit, Telegram, or WhatsApp channels above to receive early beta access keys when registration opens!
+                </p>
+<div class="coming-soon-feature-box s-4aa581">
+<div class="s-6c8eeb">
+<i class="fas fa-wand-magic-sparkles s-0d63bb"></i> Upcoming Member Perks:
+                    </div>
+<ul class="s-aea7ae">
+<li><i class="fas fa-check s-6c4b8e"></i> Verified reader badge &amp; profile flair</li>
+<li><i class="fas fa-check s-6c4b8e"></i> Community article drafting &amp; submissions</li>
+<li><i class="fas fa-check s-6c4b8e"></i> Unrestricted lossless audio &amp; stem downloads</li>
+</ul>
+</div>
+<form data-act="submit:aa7166562">
+<div class="form-group s-dd4b27">
+<label class="s-6b7db9">Get Notified on Launch</label>
+<input class="form-control" placeholder="Enter your email for launch invite..." required="" type="email"/>
+</div>
+<button class="btn btn-outline s-3d0b67" type="submit">
+<i class="fas fa-bell"></i> Notify Me When Available
+                    </button>
+</form>
+</div>
+<div class="sidebar-widget s-9f5705">
+<h3 class="sidebar-title">Community Code of Conduct</h3>
+<ul class="s-c83179">
+<li class="s-c8b354"><i class="fas fa-check s-447459"></i> Be respectful and constructive in critiques.</li>
+<li class="s-c8b354"><i class="fas fa-check s-447459"></i> Cite sources when sharing statistical claims.</li>
+<li class="s-c8b354"><i class="fas fa-check s-447459"></i> Zero tolerance for spam, hate speech, or harassment.</li>
+<li><i class="fas fa-envelope s-e45224"></i> Contact: <strong><a class="email-link" data-email="community@viralson.com" href="../mail/index.html?to=community%40viralson.com" title="Write an email to community@viralson.com">community@viralson.com</a></strong></li>
+</ul>
+</div>
+</div>
+</div>
+</div><!-- AD SLOT page-1: configure in assets/js/common/ads-config.js --><aside aria-label="Advertisement" class="ad-slot" data-ad-slot="page-1"><span class="ad-slot-label">Advertisement</span><div class="ad-slot-body"></div></aside>
+</main>
+<!-- Dynamic Footer -->
+<!-- Dynamic Footer Component -->
+<footer>
+<div class="container">
+<div class="footer-container">
+<!-- Brand Column -->
+<div class="footer-col">
+<a class="logo s-1e4789" href="../index.html">
+<div class="logo-icon s-b4f996">VS</div>
+<div class="logo-text s-33e85a">Viral Son</div>
+</a>
+<p class="s-88f670">
+                    Your trusted destination for trending news, deep-dive technology insights, lifestyle guides, entertainment culture, and vibrant community discussions.
+                </p>
+<div class="social-links">
+<a aria-label="Facebook" class="social-link" href="https://facebook.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-facebook-f"></i></a>
+<a aria-label="Twitter" class="social-link" href="https://twitter.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-twitter"></i></a>
+<a aria-label="Instagram" class="social-link" href="https://instagram.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-instagram"></i></a>
+<a aria-label="LinkedIn" class="social-link" href="https://linkedin.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+</div>
+</div>
+<!-- Quick Links Column -->
+<div class="footer-col">
+<h3>Quick Links</h3>
+<ul class="footer-links">
+<li class="footer-link"><a href="../index.html">Home</a></li>
+<li class="footer-link"><a href="../news/index.html">News</a></li>
+<li class="footer-link"><a href="../entertainment/index.html">Entertainment</a></li>
+<li class="footer-link"><a href="../technology/index.html">Technology</a></li>
+<li class="footer-link"><a href="../sports/index.html">Sports</a></li>
+<li class="footer-link"><a href="../lifestyle/index.html">Lifestyle</a></li>
+<li class="footer-link"><a href="index.html">Community Hub</a></li>
+<li class="footer-link"><a href="../about/index.html">About Us</a></li>
+<li class="footer-link"><a href="../contact/index.html">Contact Us</a></li>
+<li class="footer-link"><a href="../terms/index.html">Terms &amp; Conditions</a></li>
+</ul>
+</div>
+<!-- Dynamic Category Column -->
+<div class="footer-col">
+<h3>Community Hub</h3>
+<ul class="footer-links">
+<li class="footer-link"><a href="index.html">Trending Discussions</a></li>
+<li class="footer-link"><a href="index.html">Writer Circles</a></li>
+<li class="footer-link"><a href="index.html">Member Feedback</a></li>
+<li class="footer-link"><a href="index.html">Community Guidelines</a></li>
+<li class="footer-link"><a href="../about/index.html">Join the Team</a></li>
+</ul>
+</div>
+<!-- Contact & Newsletter Column -->
+<div class="footer-col">
+<h3>Contact &amp; Updates</h3>
+<p class="s-4b9d27">
+<strong>Department:</strong>
+<a class="email-link" data-email="community@viralson.com" href="../mail/index.html?to=community%40viralson.com" title="Write an email to community@viralson.com">community@viralson.com</a>
+</p>
+<p class="s-c55fa2">
+                    Get curated daily digests and viral stories delivered straight to your inbox.
+                </p>
+<!-- MAILCHIMP SPACE (footer form): connects through assets/js/common/mailchimp.js --><form class="footer-form" data-mailchimp="footer" novalidate="">
+<div class="form-group s-c8b354">
+<input class="form-control s-01105b" placeholder="Enter your email" required="" type="email"/>
+</div>
+<button class="btn s-56311e" type="submit">Subscribe Now</button>
+<p aria-live="polite" class="mc-status"></p></form>
+</div>
+</div>
+<div class="copyright">
+<p>© <span id="footerCurrentYear">2026</span> Viral Son. All rights reserved. Powered by <a class="powered-by" href="#" title="Colony Core">Colony Core</a><!-- PUT THE COLONY CORE WEBSITE ADDRESS IN THE href OF THE LINK ABOVE --></p>
+</div>
+</div>
+</footer>
+<!-- Auto-Update Yearly Date Script -->
+<script src="../assets/js/common/footer-year.js"></script>
+<!-- Sitewide Newsletter Popup Modal -->
+<!-- Triggered Newsletter Signup Modal with Blur Backdrop & Theme Matching -->
+<div aria-hidden="true" aria-modal="true" class="newsletter-modal-backdrop s-224b51" id="newsletterModalBackdrop" role="dialog">
+<div class="newsletter-modal-card" id="newsletterModalCard">
+<!-- Prominent Close Button -->
+<button aria-label="Close newsletter popup" class="newsletter-close-btn" id="newsletterCloseBtn" title="Close (ESC)" type="button">
+<i class="fas fa-times"></i>
+</button>
+<!-- Badge -->
+<div class="newsletter-modal-badge">
+<i class="fas fa-bolt s-2b449c"></i> Daily Viral Dispatch
+        </div>
+<h3 class="newsletter-modal-title">Stay Ahead of the Curve</h3>
+<p class="newsletter-modal-desc">
+            Get our editors' top investigative scoops, breaking tech &amp; sports reports, and cultural premieres delivered directly to your inbox every morning.
+        </p>
+<!-- Newsletter Submission Form -->
+<!-- MAILCHIMP SPACE (popup form): connects through assets/js/common/mailchimp.js --><form class="newsletter-modal-form" data-mailchimp-popup="1" id="newsletterModalForm">
+<div class="newsletter-input-group">
+<input autocomplete="email" class="newsletter-modal-input" id="newsletterModalEmail" placeholder="Enter your email address" required="" type="email"/>
+<button class="btn newsletter-modal-submit" id="newsletterModalSubmit" type="submit">
+<span>Subscribe Free</span>
+<i class="fas fa-arrow-right s-6ec01b"></i>
+</button>
+</div>
+<p class="newsletter-privacy-note">
+<i class="fas fa-shield-alt s-cc1bc0"></i> Zero spam. One-click unsubscribe anytime.
+            </p>
+</form>
+<!-- Success Confirmation State (shown post-submit) -->
+<div class="newsletter-success-state s-224b51" id="newsletterSuccessState">
+<i class="fas fa-check-circle s-dec378"></i>
+<h4 class="s-b03426">Welcome to Viral Son!</h4>
+<p class="s-16eec0">You're on the VIP list. We've queued your first morning briefing.</p>
+</div>
+</div>
+</div>
+<script src="../assets/js/common/newsletter-popup.js"></script>
+<script src="../assets/js/common/mailchimp.js"></script>
+<script src="../assets/js/common/inline-actions.js"></script><script src="../assets/js/common/ads-config.js"></script><script src="../assets/js/common/ad-slots.js"></script><script src="../assets/js/common/nav-more.js"></script><script src="../assets/js/common/hero-slider.js"></script></body>
+</html>

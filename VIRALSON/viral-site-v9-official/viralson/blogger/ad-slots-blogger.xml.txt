@@ -1,0 +1,65 @@
+<!-- ===========================================================================
+     BLOGGER (BLOGSPOT) AD SLOTS  -  copy the pieces below into your theme XML
+     (Theme > Edit HTML). The positions match the website version:
+        home page ........ 2 slots   (ad-home-1, ad-home-2)
+        label / category . 2 slots   (ad-category-1, ad-category-2)
+        post page ........ 1 slot    (ad-post-1)
+        other pages ...... 1 slot    (ad-page-1)
+     After saving, open Theme > Layout (or just "Layout"): every slot shows up as a box
+     with "Add a Gadget". Choose "AdSense" (if linked) or "HTML/JavaScript" and paste your ad code.
+     A slot with no gadget shows nothing - so nothing breaks while you are setting up.
+     Gadget names can change over time; the idea is always: add the ad code into the slot.
+     =========================================================================== -->
+
+
+<!-- ---------- 1. STYLE: paste inside <b:skin><![CDATA[ ... ]]></b:skin> ---------- -->
+.ad-slot { clear: both; max-width: 970px; margin: 2.25rem auto; padding: 0 1rem; text-align: center; }
+.ad-slot .widget { margin: 0; }
+.ad-slot .widget-content { display: flex; justify-content: center; }
+.ad-slot h3, .ad-slot .title { display: block; font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.7; margin: 0 0 0.45rem; font-weight: 400; }
+.ad-slot:empty { display: none; }
+
+
+<!-- ---------- 2. HOME PAGE: 2 slots ---------- -->
+<!-- put ad-home-1 between the "featured posts" block and the "latest" block -->
+<b:if cond='data:blog.url == data:blog.homepageUrl'>
+  <b:section class='ad-slot' id='ad-home-1' maxwidgets='1' showaddelement='yes'/>
+</b:if>
+
+<!-- put ad-home-2 after the last post block, before the newsletter band / footer -->
+<b:if cond='data:blog.url == data:blog.homepageUrl'>
+  <b:section class='ad-slot' id='ad-home-2' maxwidgets='1' showaddelement='yes'/>
+</b:if>
+
+
+<!-- ---------- 3. CATEGORY (LABEL) PAGES: 2 slots ---------- -->
+<!-- ad-category-1: after the first/featured post of the list -->
+<b:if cond='data:blog.searchLabel'>
+  <b:section class='ad-slot' id='ad-category-1' maxwidgets='1' showaddelement='yes'/>
+</b:if>
+
+<!-- ad-category-2: after the last post of the list (before the footer) -->
+<b:if cond='data:blog.searchLabel'>
+  <b:section class='ad-slot' id='ad-category-2' maxwidgets='1' showaddelement='yes'/>
+</b:if>
+
+
+<!-- ---------- 4. POST PAGE: 1 slot ---------- -->
+<!-- put it right AFTER <data:post.body/> and the share/label row, and BEFORE the author box / comments -->
+<b:if cond='data:blog.pageType == "item"'>
+  <b:section class='ad-slot' id='ad-post-1' maxwidgets='1' showaddelement='yes'/>
+</b:if>
+
+
+<!-- ---------- 5. EVERY OTHER PAGE (About, Contact, static pages): 1 slot ---------- -->
+<!-- put it at the bottom of the page content, just before the footer -->
+<b:if cond='data:blog.pageType == "static_page"'>
+  <b:section class='ad-slot' id='ad-page-1' maxwidgets='1' showaddelement='yes'/>
+</b:if>
+
+
+<!-- ---------- 6. IF THE LAYOUT PAGE DOES NOT SHOW A SLOT ----------
+     Some themes hide a section that sits inside <b:if>. In that case remove the <b:if> wrapper
+     (keep the <b:section> line) and hide the slot on the wrong pages with CSS instead, for example:
+        body:not(.is-home) #ad-home-1 { display: none; }
+-->

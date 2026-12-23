@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html data-root="../" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Latest News &amp; Global Updates | Viral Son</title>
+<meta content="Stay informed with breaking global news, geopolitical analyses, climate initiatives, and economic reports." name="description"/>
+<!-- OpenGraph Metadata -->
+<meta content="Latest News &amp; Global Updates | Viral Son" property="og:title"/>
+<meta content="Stay informed with breaking global news, geopolitical analyses, climate initiatives, and economic reports." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://viralson.com/news/" property="og:url"/>
+<!-- Font Awesome -->
+<link href="../assets/css/common/icons.css" rel="stylesheet"/>
+<!-- Master Stylesheet -->
+<link href="../assets/css/common/style.css" rel="stylesheet"/><link href="../assets/css/pages/news.css" rel="stylesheet"/>
+<!-- Theme Initialization to prevent FOUC -->
+<script src="../assets/js/common/theme-init.js"></script>
+</head>
+<body class="">
+<!-- Global Reusable Page Loader -->
+<!-- Reusable Page Loader Component -->
+<div class="page-loader" id="pageLoader">
+<div class="vs-logo">VS</div>
+<div class="loading-lines">
+<div class="line"></div>
+<div class="line"></div>
+<div class="line"></div>
+<div class="line"></div>
+</div>
+</div>
+<script src="../assets/js/common/page-loader.js"></script>
+<!-- Dynamic Header -->
+<!-- Header Component with Search, Dark Mode & Navigation -->
+<header>
+<div class="container header-container">
+<a class="logo" href="../index.html">
+<div class="logo-icon">VS</div>
+<div class="logo-text">Viral Son</div>
+</a>
+<!-- Desktop Navigation -->
+<nav class="nav-wrapper">
+<ul class="nav-menu" id="navMenu">
+<li><a class="nav-link" href="../index.html">Home</a></li>
+<li><a class="nav-link active" href="index.html">News</a></li>
+<li><a class="nav-link" href="../entertainment/index.html">Entertainment</a></li>
+<li><a class="nav-link" href="../technology/index.html">Technology</a></li>
+<li><a class="nav-link" href="../sports/index.html">Sports</a></li>
+<li><a class="nav-link" href="../lifestyle/index.html">Lifestyle</a></li>
+<li><a class="nav-link" href="../community/index.html">Community</a></li>
+<li><a class="nav-link" href="../about/index.html">About</a></li>
+<li><a class="nav-link" href="../contact/index.html">Contact</a></li>
+</ul>
+</nav>
+<!-- Header Actions: Search, Dark Mode, Mobile Toggle -->
+<div class="header-actions">
+<!-- Search Button -->
+<button aria-label="Open search dialog" class="action-btn search-trigger" id="searchOpenBtn" title="Search site (Press /)">
+<i class="fas fa-search"></i>
+<span class="search-hint">Search...</span>
+</button>
+<!-- Dark Mode Toggle Button -->
+<button aria-label="Toggle dark mode" class="action-btn theme-toggle" id="themeToggleBtn" title="Toggle dark/light mode">
+<i class="fas fa-moon" id="themeIcon"></i>
+</button>
+<!-- Mobile Menu Toggle Button -->
+<button aria-label="Toggle mobile menu" class="mobile-menu-btn" id="mobileMenuBtn">
+<i class="fas fa-bars" id="menuIcon"></i>
+</button>
+</div>
+</div>
+</header>
+<!-- Site-Wide Search Modal Overlay -->
+<div aria-hidden="true" aria-modal="true" class="search-modal-backdrop" id="searchModal" role="dialog">
+<div class="search-modal-card">
+<div class="search-input-wrapper">
+<i class="fas fa-search search-input-icon"></i>
+<input autocomplete="off" class="search-input" id="searchInput" placeholder="Search news, tech, music, guides, topics..." type="text"/>
+<button aria-label="Clear search input" class="search-clear-btn s-224b51" id="searchClearBtn" type="button">
+<i class="fas fa-times"></i>
+</button>
+<button aria-label="Close search" class="search-close-btn" id="searchCloseBtn" type="button">
+<span class="esc-badge">ESC</span>
+</button>
+</div>
+<div class="search-results-container">
+<div class="search-summary s-224b51" id="searchResultsSummary"></div>
+<ul class="search-results-list" id="searchResultsList"></ul>
+<div class="search-empty-state" id="searchEmptyState">
+<i class="fas fa-search s-967bc0"></i>
+<p>Type keywords to search across articles, audio downloads, and topic hubs.</p>
+<div class="search-quick-tags">
+<span>Popular:</span>
+<button class="quick-tag-btn" data-act="click:a37040b96" type="button">Climate</button>
+<button class="quick-tag-btn" data-act="click:aa038cd0b" type="button">AI</button>
+<button class="quick-tag-btn" data-act="click:a61bec4c8" type="button">Phone</button>
+<button class="quick-tag-btn" data-act="click:ab64da772" type="button">Music</button>
+<button class="quick-tag-btn" data-act="click:a3eb2e998" type="button">Productivity</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src="../assets/js/common/header-search.js"></script>
+<!-- Main Content Area -->
+<main>
+<!-- Page Header -->
+<section class="page-header">
+<div class="container">
+<span class="post-category news s-5aab2b">World Coverage</span>
+<h1>Latest Global News</h1>
+<p>Stay updated with verified reporting, breaking developments, and insightful geopolitical analysis from around the globe.</p>
+</div>
+</section><!-- HERO SLIDER (categoryHero): rotates every 3 seconds. Edit the slides here; speed = data-interval (milliseconds) -->
+<section class="hero-slider-section" id="categoryHero"><div class="container"><h2 class="hero-slider-title"><i class="fas fa-fire"></i> Top 5 trending in News</h2><div aria-label="Top trending news articles" aria-roledescription="carousel" class="hero-slider" data-hero-slider="" data-interval="3000" role="region">
+<div class="hero-slider-frame">
+<div class="hero-slider-track">
+<a aria-label="1 of 5: Global Summit Addresses Climate Change Solutions" aria-roledescription="slide" class="hero-slide" href="../posts/global-climate-summit/index.html" role="group">
+<img alt="Climate Summit" decoding="async" src="https://images.unsplash.com/photo-1588681664899-f142ff2dc9b1?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-fire"></i> Trending #1 · Environment &amp; Climate</span><h2 class="hero-slide-title">Global Summit Addresses Climate Change Solutions</h2><p class="hero-slide-text">World leaders gather to formalize actionable plans for reducing carbon emissions, establishing a $100B adaptation fund, and protecting biodiversity.</p><span class="hero-slide-cta">Read story <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="2 of 5: Green Bonds Hit Record Volume in Q2" aria-roledescription="slide" class="hero-slide" href="../posts/global-climate-summit/index.html" role="group">
+<img alt="Global Financial Market" decoding="async" src="https://images.unsplash.com/photo-1551135049-8a33b5883817?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-fire"></i> Trending #2 · Economy</span><h2 class="hero-slide-title">Green Bonds Hit Record Volume in Q2</h2><p class="hero-slide-text">Sustainable finance gains traction as international institutional investors allocate record funds to renewable grid projects.</p><span class="hero-slide-cta">Read story <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="3 of 5: Trade Alliances Form New Digital Shipping Standards" aria-roledescription="slide" class="hero-slide" href="../posts/global-climate-summit/index.html" role="group">
+<img alt="Diplomacy summit" decoding="async" src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-fire"></i> Trending #3 · Diplomacy</span><h2 class="hero-slide-title">Trade Alliances Form New Digital Shipping Standards</h2><p class="hero-slide-text">Global port authorities sign cross-border smart customs accord to eliminate friction in international supply chains.</p><span class="hero-slide-cta">Read story <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="4 of 5: Semiconductor Innovations Power Next-Gen Renewable Grids" aria-roledescription="slide" class="hero-slide" href="../posts/future-of-ai/index.html" role="group">
+<img alt="Tech News" decoding="async" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-fire"></i> Trending #4 · Science &amp; Tech</span><h2 class="hero-slide-title">Semiconductor Innovations Power Next-Gen Renewable Grids</h2><p class="hero-slide-text">Ultra-efficient microchips allow microgrids to optimize battery distribution in real time.</p><span class="hero-slide-cta">Read story <i class="fas fa-arrow-right"></i></span></span>
+</a>
+<a aria-label="5 of 5: Global Voter Participation Trends in 2026" aria-roledescription="slide" class="hero-slide" href="../posts/simple-post/index.html" role="group">
+<img alt="World Politics" decoding="async" src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"/>
+<span class="hero-slide-shade"></span>
+<span class="hero-slide-caption"><span class="hero-slide-tag"><i class="fas fa-fire"></i> Trending #5 · World &amp; Politics</span><h2 class="hero-slide-title">Global Voter Participation Trends in 2026</h2><p class="hero-slide-text">How digital voting transparency and mobile registration drives are boosting civic engagement globally.</p><span class="hero-slide-cta">Read story <i class="fas fa-arrow-right"></i></span></span>
+</a>
+</div>
+<span aria-hidden="true" class="hero-counter">1 / 5</span>
+<button aria-label="Previous slide" class="hero-nav prev" type="button"><i class="fas fa-chevron-left"></i></button>
+<button aria-label="Next slide" class="hero-nav next" type="button"><i class="fas fa-chevron-right"></i></button>
+<div class="hero-slider-bar"><div class="hero-dots"><button aria-label="Show slide 1" class="hero-dot" type="button"></button><button aria-label="Show slide 2" class="hero-dot" type="button"></button><button aria-label="Show slide 3" class="hero-dot" type="button"></button><button aria-label="Show slide 4" class="hero-dot" type="button"></button><button aria-label="Show slide 5" class="hero-dot" type="button"></button></div><button aria-label="Pause automatic rotation" class="hero-play" type="button"><i class="fas fa-pause"></i></button></div>
+</div>
+</div></div></section>
+<div class="container">
+<!-- Category Filter Pills with Auto-Selection Tags -->
+<div class="filter-pills" id="newsFilterPills">
+<span class="filter-pill active" data-tag="all">All News</span>
+<span class="filter-pill" data-tag="world">World &amp; Politics</span>
+<span class="filter-pill" data-tag="climate">Climate &amp; Nature</span>
+<span class="filter-pill" data-tag="business">Business &amp; Markets</span>
+<span class="filter-pill" data-tag="science">Science &amp; Health</span>
+</div>
+<div class="news-container">
+<!-- Main News Column -->
+<div class="news-main">
+<!-- Lead Article -->
+<article class="news-card featured" data-tags="climate nature environment policy news">
+<div class="news-image">
+<img alt="Climate Summit" loading="lazy" src="https://images.unsplash.com/photo-1588681664899-f142ff2dc9b1?auto=format&amp;fit=crop&amp;w=800&amp;q=80"/>
+</div>
+<div class="news-content">
+<span class="post-category news">Environment &amp; Climate</span>
+<h2 class="news-title"><a href="../posts/global-climate-summit/index.html">Global Summit Addresses Climate Change Solutions</a></h2>
+<p class="news-date">June 18, 2026 • By <a class="byline-link" href="../author/michael-chen/index.html">Michael Chen</a> • 7 min read</p>
+<p class="s-18eb93">World leaders gather to formalize actionable plans for reducing carbon emissions, establishing a $100B adaptation fund, and protecting biodiversity.</p>
+<a class="btn" href="../posts/global-climate-summit/index.html">Read Full Story</a>
+</div>
+</article>
+<!-- News Grid -->
+<div class="two-col-grid">
+<article class="news-card" data-tags="business markets economy finance green">
+<div class="news-image s-eb3d00">
+<img alt="Global Financial Market" loading="lazy" src="https://images.unsplash.com/photo-1551135049-8a33b5883817?auto=format&amp;fit=crop&amp;w=600&amp;q=80"/>
+</div>
+<div class="news-content s-2f40de">
+<span class="post-category s-41f875">Economy</span>
+<h3 class="s-ff6c71"><a href="../posts/global-climate-summit/index.html">Green Bonds Hit Record Volume in Q2</a></h3>
+<p class="news-date">June 17, 2026 • 4 min read • By <a class="byline-link" href="../author/michael-chen/index.html">Michael Chen</a></p>
+<p class="s-16eec0">Sustainable finance gains traction as international institutional investors allocate record funds to renewable grid projects.</p>
+</div>
+</article>
+<article class="news-card" data-tags="world politics diplomacy trade alliances">
+<div class="news-image s-eb3d00">
+<img alt="Diplomacy summit" loading="lazy" src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&amp;fit=crop&amp;w=600&amp;q=80"/>
+</div>
+<div class="news-content s-2f40de">
+<span class="post-category news">Diplomacy</span>
+<h3 class="s-ff6c71"><a href="../posts/global-climate-summit/index.html">Trade Alliances Form New Digital Shipping Standards</a></h3>
+<p class="news-date">June 15, 2026 • 5 min read • By <a class="byline-link" href="../author/michael-chen/index.html">Michael Chen</a></p>
+<p class="s-16eec0">Global port authorities sign cross-border smart customs accord to eliminate friction in international supply chains.</p>
+</div>
+</article>
+</div>
+<!-- Additional News List Items -->
+<article class="news-card mini-news-card" data-tags="science health technology semiconductors">
+<img alt="Tech News" class="mini-news-img" loading="lazy" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&amp;fit=crop&amp;w=400&amp;q=80"/>
+<div class="mini-news-body">
+<span class="post-category tech">Science &amp; Tech</span>
+<h3 class="s-363c11"><a href="../posts/future-of-ai/index.html">Semiconductor Innovations Power Next-Gen Renewable Grids</a></h3>
+<p class="news-date">June 14, 2026 • 3 min read • By <a class="byline-link" href="../author/alex-morgan/index.html">Alex Morgan</a></p>
+<p class="s-22a2d7">Ultra-efficient microchips allow microgrids to optimize battery distribution in real time.</p>
+</div>
+</article>
+<article class="news-card mini-news-card" data-tags="world politics elections democracy">
+<img alt="World Politics" class="mini-news-img" loading="lazy" src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&amp;fit=crop&amp;w=400&amp;q=80"/>
+<div class="mini-news-body">
+<span class="post-category news">World &amp; Politics</span>
+<h3 class="s-363c11"><a href="../posts/simple-post/index.html">Global Voter Participation Trends in 2026</a></h3>
+<p class="news-date">June 13, 2026 • 5 min read • By <a class="byline-link" href="../author/viral-son-staff/index.html">Viral Son Staff</a></p>
+<p class="s-22a2d7">How digital voting transparency and mobile registration drives are boosting civic engagement globally.</p>
+</div>
+</article>
+</div><!-- AD SLOT category-1: configure in assets/js/common/ads-config.js --><aside aria-label="Advertisement" class="ad-slot" data-ad-slot="category-1"><span class="ad-slot-label">Advertisement</span><div class="ad-slot-body"></div></aside>
+<!-- Sidebar -->
+<aside class="news-sidebar">
+<div class="sidebar-widget">
+<h3 class="sidebar-title">Trending in News</h3>
+<ul class="trending-list">
+<li class="trending-item">
+<a class="trending-title" href="../posts/global-climate-summit/index.html">195 Nations Ratify Clean Transition Pledge</a>
+<div class="trending-meta"><span>Climate</span> • <span>24.5K reads</span></div>
+</li>
+<li class="trending-item">
+<a class="trending-title" href="../posts/future-of-ai/index.html">AI Regulations Discussed at G7 Summit</a>
+<div class="trending-meta"><span>Tech/Policy</span> • <span>19.1K reads</span></div>
+</li>
+<li class="trending-item">
+<a class="trending-title" href="../posts/revolutionary-foldable-phone/index.html">Tech Supply Chains Diversify Across SE Asia</a>
+<div class="trending-meta"><span>Economy</span> • <span>14.3K reads</span></div>
+</li>
+</ul>
+</div>
+<div class="sidebar-widget">
+<h3 class="sidebar-title">Filter by Topic</h3>
+<div class="s-59074f">
+<a class="quick-tag-btn s-50b503" href="index.html?tag=climate">🌿 Climate &amp; Nature (14)</a>
+<a class="quick-tag-btn s-50b503" href="index.html?tag=world">🏛️ World Politics (18)</a>
+<a class="quick-tag-btn s-50b503" href="index.html?tag=business">📈 Business &amp; Markets (12)</a>
+<a class="quick-tag-btn s-50b503" href="index.html?tag=science">🧬 Science &amp; Health (9)</a>
+</div>
+</div>
+</aside>
+</div>
+<!-- AD SLOT category-2: configure in assets/js/common/ads-config.js --><aside aria-label="Advertisement" class="ad-slot" data-ad-slot="category-2"><span class="ad-slot-label">Advertisement</span><div class="ad-slot-body"></div></aside></div>
+<!-- Category Tabs & Dynamic Tag Filter Script -->
+<script src="../assets/js/common/category-filter.js"></script>
+</main>
+<!-- Dynamic Footer -->
+<!-- Dynamic Footer Component -->
+<footer>
+<div class="container">
+<div class="footer-container">
+<!-- Brand Column -->
+<div class="footer-col">
+<a class="logo s-1e4789" href="../index.html">
+<div class="logo-icon s-b4f996">VS</div>
+<div class="logo-text s-33e85a">Viral Son</div>
+</a>
+<p class="s-88f670">
+                    Your trusted destination for trending news, deep-dive technology insights, lifestyle guides, entertainment culture, and vibrant community discussions.
+                </p>
+<div class="social-links">
+<a aria-label="Facebook" class="social-link" href="https://facebook.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-facebook-f"></i></a>
+<a aria-label="Twitter" class="social-link" href="https://twitter.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-twitter"></i></a>
+<a aria-label="Instagram" class="social-link" href="https://instagram.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-instagram"></i></a>
+<a aria-label="LinkedIn" class="social-link" href="https://linkedin.com/" rel="noopener noreferrer" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+</div>
+</div>
+<!-- Quick Links Column -->
+<div class="footer-col">
+<h3>Quick Links</h3>
+<ul class="footer-links">
+<li class="footer-link"><a href="../index.html">Home</a></li>
+<li class="footer-link"><a href="index.html">News</a></li>
+<li class="footer-link"><a href="../entertainment/index.html">Entertainment</a></li>
+<li class="footer-link"><a href="../technology/index.html">Technology</a></li>
+<li class="footer-link"><a href="../sports/index.html">Sports</a></li>
+<li class="footer-link"><a href="../lifestyle/index.html">Lifestyle</a></li>
+<li class="footer-link"><a href="../community/index.html">Community Hub</a></li>
+<li class="footer-link"><a href="../about/index.html">About Us</a></li>
+<li class="footer-link"><a href="../contact/index.html">Contact Us</a></li>
+<li class="footer-link"><a href="../terms/index.html">Terms &amp; Conditions</a></li>
+</ul>
+</div>
+<!-- Dynamic Category Column -->
+<div class="footer-col">
+<h3>News Categories</h3>
+<ul class="footer-links">
+<li class="footer-link"><a href="../posts/global-climate-summit/index.html">Climate &amp; Environment</a></li>
+<li class="footer-link"><a href="index.html">Global Politics</a></li>
+<li class="footer-link"><a href="index.html">Finance &amp; Markets</a></li>
+<li class="footer-link"><a href="index.html">Science Breakthroughs</a></li>
+<li class="footer-link"><a href="index.html">Breaking Headlines</a></li>
+</ul>
+</div>
+<!-- Contact & Newsletter Column -->
+<div class="footer-col">
+<h3>Contact &amp; Updates</h3>
+<p class="s-4b9d27">
+<strong>Department:</strong>
+<a class="email-link" data-email="news@viralson.com" href="../mail/index.html?to=news%40viralson.com" title="Write an email to news@viralson.com">news@viralson.com</a>
+</p>
+<p class="s-c55fa2">
+                    Get curated daily digests and viral stories delivered straight to your inbox.
+                </p>
+<!-- MAILCHIMP SPACE (footer form): connects through assets/js/common/mailchimp.js --><form class="footer-form" data-mailchimp="footer" novalidate="">
+<div class="form-group s-c8b354">
+<input class="form-control s-01105b" placeholder="Enter your email" required="" type="email"/>
+</div>
+<button class="btn s-56311e" type="submit">Subscribe Now</button>
+<p aria-live="polite" class="mc-status"></p></form>
+</div>
+</div>
+<div class="copyright">
+<p>© <span id="footerCurrentYear">2026</span> Viral Son. All rights reserved. Powered by <a class="powered-by" href="#" title="Colony Core">Colony Core</a><!-- PUT THE COLONY CORE WEBSITE ADDRESS IN THE href OF THE LINK ABOVE --></p>
+</div>
+</div>
+</footer>
+<!-- Auto-Update Yearly Date Script -->
+<script src="../assets/js/common/footer-year.js"></script>
+<!-- Sitewide Newsletter Popup Modal -->
+<!-- Triggered Newsletter Signup Modal with Blur Backdrop & Theme Matching -->
+<div aria-hidden="true" aria-modal="true" class="newsletter-modal-backdrop s-224b51" id="newsletterModalBackdrop" role="dialog">
+<div class="newsletter-modal-card" id="newsletterModalCard">
+<!-- Prominent Close Button -->
+<button aria-label="Close newsletter popup" class="newsletter-close-btn" id="newsletterCloseBtn" title="Close (ESC)" type="button">
+<i class="fas fa-times"></i>
+</button>
+<!-- Badge -->
+<div class="newsletter-modal-badge">
+<i class="fas fa-bolt s-2b449c"></i> Daily Viral Dispatch
+        </div>
+<h3 class="newsletter-modal-title">Stay Ahead of the Curve</h3>
+<p class="newsletter-modal-desc">
+            Get our editors' top investigative scoops, breaking tech &amp; sports reports, and cultural premieres delivered directly to your inbox every morning.
+        </p>
+<!-- Newsletter Submission Form -->
+<!-- MAILCHIMP SPACE (popup form): connects through assets/js/common/mailchimp.js --><form class="newsletter-modal-form" data-mailchimp-popup="1" id="newsletterModalForm">
+<div class="newsletter-input-group">
+<input autocomplete="email" class="newsletter-modal-input" id="newsletterModalEmail" placeholder="Enter your email address" required="" type="email"/>
+<button class="btn newsletter-modal-submit" id="newsletterModalSubmit" type="submit">
+<span>Subscribe Free</span>
+<i class="fas fa-arrow-right s-6ec01b"></i>
+</button>
+</div>
+<p class="newsletter-privacy-note">
+<i class="fas fa-shield-alt s-cc1bc0"></i> Zero spam. One-click unsubscribe anytime.
+            </p>
+</form>
+<!-- Success Confirmation State (shown post-submit) -->
+<div class="newsletter-success-state s-224b51" id="newsletterSuccessState">
+<i class="fas fa-check-circle s-dec378"></i>
+<h4 class="s-b03426">Welcome to Viral Son!</h4>
+<p class="s-16eec0">You're on the VIP list. We've queued your first morning briefing.</p>
+</div>
+</div>
+</div>
+<script src="../assets/js/common/newsletter-popup.js"></script>
+<script src="../assets/js/common/mailchimp.js"></script>
+<script src="../assets/js/common/inline-actions.js"></script><script src="../assets/js/common/ads-config.js"></script><script src="../assets/js/common/ad-slots.js"></script><script src="../assets/js/common/nav-more.js"></script><script src="../assets/js/common/hero-slider.js"></script></body>
+</html>
